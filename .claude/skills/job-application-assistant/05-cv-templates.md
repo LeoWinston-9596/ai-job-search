@@ -109,12 +109,28 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For machine learning engineer roles:**
+> Machine learning engineer with production computer vision experience. Built and maintained an OCR document-parsing pipeline for medical examination and lab reports, deployed across 2,000+ health-screening institutions under Ping An Group, holding 98%+ on both accuracy and recall across 99% of processed reports. Currently completing a Master of Computer Science (Machine Learning and Big Data) at the University of Wollongong, broadening from vision into ML systems and big-data engineering. Works in Python, PyTorch, OpenCV and PaddleOCR, across detection, segmentation and classification architectures.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For computer vision roles:**
+> Computer vision engineer experienced in taking messy real-world data to production reliability. Built a medical-report OCR pipeline serving 2,000+ institutions at 98%+ accuracy and recall, and developed the data strategy for an industrial gear defect detection system that reached MIoU 0.94 on a live production line. Works across detection (YOLO, R-CNN), segmentation (UNet, HRNet, DeepLabV3) and classification (ResNet, MobileNet). Completing a Master of Computer Science (Machine Learning and Big Data) at the University of Wollongong, following an earlier career in mechanical engineering that grounds the work in industrial and manufacturing contexts.
+
+**For data / Python engineering roles (wider net):**
+> Python engineer with production experience delivering data-extraction and machine learning systems. Built and maintained an OCR pipeline turning unstructured medical reports into structured data for 2,000+ health-screening institutions, sustaining 98%+ accuracy and recall on health data. Experienced with PyTorch, OpenCV, Django, Docker and Linux. Completing a Master of Computer Science (Machine Learning and Big Data) at the University of Wollongong.
+
+### Rules for CV output (established during /setup)
+
+- **Never state an aggregate years-of-experience figure. Not 8, not 6.5, not 2.** Every available number misleads. The source CV said 8 (arithmetically false). The roles total ~6.5 years, but only **roughly 2 to 2.5 years is computer-related work** — the DeepBlue period was approximately half learning and half working, a deliberate pivot out of mechanical engineering. "6.5 years" implies 6.5 years of ML and will not survive an interview; "2 years" discards three years of real engineering and the industrial domain knowledge that makes him unusual. **Put the dates on the page and let the reader do the arithmetic.** Lead with what was built, not with how long.
+- **The DeepBlue role is a transition, not a peak.** Jun 2021 – Jul 2023 as an algorithm engineer, roughly half spent learning ML on the job. The title is real and stays. The bullets must not imply a fully-formed ML engineer.
+- **The gear project: claim the data strategy, not the architecture.** He owned the data approach and the GAN/OpenCV synthetic defect generation. He did **not** design the end-to-end algorithm approach and did **not** make the HRNet selection. The source CV claimed both. Never restore those claims.
+- **The Ping An OCR work is solid and fully his** — the column-splitting extraction module, the template configuration across institutions, the recognition optimisation. This is the one place to be unreserved.
+- **Omit age.** The source CV listed 30. Standard in China, a liability in Australia — it is not asked for and invites bias.
+- **Omit GitHub** until the profile has something to show. It currently holds forks and undescribed course repos, and a hiring manager who clicks will find nothing supporting the CV's claims. Revisit once `tax-helper` is pinned and a vision project is up.
+- **Use PTE Academic 71, not CET-6.** CET-6 is a Chinese domestic exam and means nothing to an Australian reader.
+- **Surface the Ping An association** wherever truthful. Farben, DeepBlue and Kangni carry no recognition in Australia; Ping An Group is the profile's only internationally recognisable anchor, and the Farben role was on-site with Ping An Technology.
+- **Keep Hongtu scoped to contributions.** He joined an in-flight project for two months. The project's headline metrics are not his to claim end-to-end.
+- **Keep Kangni to 1-2 bullets.** Its value is the pivot narrative and industrial domain context.
+- **Lead with the Ping An OCR system.** It is the strongest thing in the profile: scale, a recognisable client, and a hard reliability number.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.

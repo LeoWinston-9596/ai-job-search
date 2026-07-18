@@ -1,10 +1,14 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Zhijia Zhang
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+## Communication
+
+- **Respond to Zhijia in Chinese (中文).** This is the working language of the conversation.
+- **Generated application documents follow the language of the job posting, not the conversation.** For Australian roles that means English CVs and English cover letters, regardless of the fact that the discussion around them is in Chinese. Do not translate a CV into Chinese because the conversation is in Chinese. See `03-writing-style.md` ("Multi-language Applications").
+- **Profile and skill files stay in English.** They are read by the framework and quoted into English documents; mixing languages there causes drift between what the profile says and what lands on the CV.
+- Chinese company, institution and project names may be kept alongside their English forms where that aids accuracy (e.g. Nanjing Kangni Mechanical & Electrical / 南京康尼机电).
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Zhijia Zhang, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,83 +17,137 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Name:** Zhijia Zhang (张志佳)
+- **Location:** Wollongong, NSW, Australia (Sydney on-site acceptable; Australia-wide remote acceptable; will not relocate to other capitals)
+- **Phone:** 0422 892 340
+- **Email:** leowinston9596@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/zhijiazhang-710043330
+- **Languages:** Mandarin (native), English (PTE Academic 71 overall)
+- **Status:** Master's student at the University of Wollongong (graduating Dec 2026), with ~6.5 years of prior full-time engineering experience in China
+- **LinkedIn headline:** "Machine Learning & Computer Vision Engineer | OCR · Python · PyTorch · PaddleOCR | Master of Computer Science @ UOW | Open to Internship / Part-time / Remote"
+
+### Work rights (a hard filter on every job - check this first)
+| Period | Rights |
+|--------|--------|
+| Until 26 Jul 2026 | Unrestricted (scheduled course break) |
+| 26 Jul 2026 - Dec 2026 | 48 hours/fortnight (session in progress) |
+| Dec 2026 onward | Unrestricted (485 Temporary Graduate visa) |
+
+Full-time ongoing roles starting before Dec 2026 are not viable. Roles starting Dec 2026 or later are unconstrained - Australian graduate programs recruit 6-12 months ahead, so these are open now and should be pursued. Verify conditions with UOW or Home Affairs; this is a search filter, not immigration advice.
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Master of Computer Science, Machine Learning and Big Data** (Mar 2025 - Dec 2026) - University of Wollongong, NSW
+  - Topics: machine learning, deep learning, computer vision, big-data engineering
+- **BEng Mechanical Engineering** (Sep 2014 - Jul 2018) - Dalian Jiaotong University, Dalian, China
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+~6 years 6 months of total employment (Jul 2018 - Dec 2024), of which **only ~2 to 2.5 years is computer-related work**.
+
+**Never state an aggregate years figure on any document — not 8, not 6.5, not 2.** The source CV claimed 8 (false on its own dates). 6.5 is arithmetically true but implies 6.5 years of ML and will collapse in an interview. 2 discards three years of real engineering and the industrial domain knowledge that makes this profile unusual here. **Put the dates on the page; let the reader do the arithmetic. Lead with what was built.**
+
+| Role | Period | Computer work? |
+|------|--------|----------------|
+| Kangni - Mechanical Engineer | Jul 2018 - Jun 2021 (3y) | No |
+| DeepBlue - Algorithm Engineer | Jun 2021 - Jul 2023 (2y1m) | **Partly** - ~half learning, half working. A pivot period. |
+| Hongtu - Algorithm Engineer | Jul - Aug 2023 (2m) | Yes (contributory) |
+| Farben - Python Engineer | Sep 2023 - Dec 2024 (1y4m) | Yes, fully |
+
+- **Python Engineer (OCR / Computer Vision)** (Sep 2023 - Dec 2024) - **Farben Information Technology** (Nanjing, China)
+  - Placed on-site with the project team at **Ping An Technology (Ping An Group)**
+  - Built and maintained an OCR document-parsing pipeline extracting structured data from medical examination and lab-test reports, using Python, PaddleOCR and PyTorch
+  - Delivered to 2,000+ health-screening institutions, replacing manual data entry
+  - **98%+ on both accuracy and recall across 99% of processed reports**
+
+- **Algorithm Engineer** (Jul 2023 - Aug 2023) - **Nanjing Hongtu AI Technology Research Institute** (Nanjing, China)
+  - Joined an **already in-flight** skin-imaging diagnostic project; contributed to syphilis classification/titre work and freckle/pigment/oil detection
+  - The project's headline metrics are not his to claim end-to-end - scope all bullets to his contributions
+
+- **Algorithm Engineer** (Jun 2021 - Jul 2023) - **DeepBlue Technology (Nanjing)** (Nanjing, China)
+  - **Transition period: ~half learning ML, half working.** The pivot out of mechanical engineering. Led parts of the work, not the whole.
+  - Developed the **data strategy** for gear surface defect detection for Changjiang Gear Factory: GAN + OpenCV synthetic defect samples to correct class imbalance, augmentation, morphological pre-labelling
+  - Contributed to model training and tuning on the deployed HRNet-based system (MIoU 0.94, 99% detection rate)
+  - **Two claims from the source CV are false and must never be restored:** that he designed the end-to-end algorithm approach (he led the *data* strategy only), and that he selected HRNet by comparative evaluation (the architecture decision was not his)
+
+- **Mechanical Engineer** (Jul 2018 - Jun 2021) - **Nanjing Kangni Mechanical & Electrical** (Nanjing, China)
+  - Pre-pivot. Keep to 1-2 bullets; its value is the pivot narrative and industrial domain context
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python, PyTorch, OpenCV, PaddleOCR, scikit-learn
+- **Secondary:** ONNX, TensorRT, Django, Docker, git, labelme, Linux
+- **Architectures:** YOLO / R-CNN (detection); UNet, HRNet, Hourglass, DeepLabV3 (segmentation); VGG, ResNet, MobileNet (classification); GAN (synthetic data)
+- **Domain:** medical document OCR and healthcare data extraction; industrial visual inspection and defect detection; medical imaging
+- **Genuine gaps (never paper over):** cloud platforms (AWS/GCP/Azure), MLOps, NLP/LLMs (awareness only), SQL/data warehousing, distributed systems, Australian local experience
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **PTE Academic** - 71 overall. Use this in Australian applications.
+- **CET-6** - Chinese domestic English exam. Omit from Australian CVs; it carries no recognition here.
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+None.
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+None.
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+Thin, and knowingly so. No formal assessment, no reference letters, no LinkedIn recommendations. See `.claude/skills/job-application-assistant/02-behavioral-profile.md` for the evidential warning before using any of it.
+- **Outcome-and-reliability orientation** *(inferred)* - frames work by whether the result can be depended on, corroborated by his own metrics (98% accuracy and recall; 99% detection rate)
+- **Industry-first self-positioning** *(inferred)* - identifies as a practitioner who happens to be studying, which is accurate to his history
+- **Practical problem-solving under data constraints** *(evidenced by work, not self-description)* - GAN synthetic data for class imbalance; architecture selection by comparison
+- **Strengths:** production reliability, computer vision depth, working with messy real-world data
+- **Growth areas:** not established - do not invent one
+- **Thrives in:** not established - ask before an offer conversation
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Turning messy, real-world data into systems people can rely on
+- Vision systems with real users and a measurable accuracy bar
+- Problems where the data itself is the obstacle
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Machine learning / computer vision roles: any Australian employer with production vision or document-extraction work
+- Healthcare and medtech: the closest match to the Ping An OCR record
+- Industrial, manufacturing and mining tech: the gear-defect work plus his mechanical background make this a rare combination in Australia
+- Graduate programs (Dec 2026 / 2027 starts): recruiting now on long lead times
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Pure data-entry or annotation work (a live risk - an OCR background attracts exactly these)
+- Non-technical or support roles
+- On-site roles outside Wollongong/Sydney
+
+### Career Direction
+General ML engineer within 3-5 years, broadening beyond computer vision. Score vision-only roles with no path outward *lower* on career alignment than their technical match implies.
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)
 - `.claude/skills/` - AI skill definitions for the application workflow
 - `.agents/skills/` - Job search CLI tools
+- `documents/` - Source career documents (`/setup` Path A reads these)
 
 ## Workflow for New Job Applications
 1. User provides a job posting (URL or text)
-2. **Always evaluate fit first**: skills match, experience match, behavioral/culture match. Present this assessment to the user before proceeding.
-3. If good fit: create targeted CV (`cv/main_<company>.tex`) and cover letter (`cover_letters/cover_<company>_<role>.tex`)
-4. **Verify both documents** (see Verification Checklist below)
-5. Prepare interview talking points based on the role requirements and your strengths
+2. **Check work rights first** (see table above) - it is a pass/fail gate, not a scoring dimension
+3. **Always evaluate fit**: skills match, experience match, behavioral/culture match. Present this assessment to the user before proceeding.
+4. If good fit: create targeted CV (`cv/main_<company>.tex`) and cover letter (`cover_letters/cover_<company>_<role>.tex`)
+5. **Verify both documents** (see Verification Checklist below)
+6. Prepare interview talking points based on the role requirements and your strengths
 
 **Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name.
+
+## Profile-Specific Rules for Generated Documents
+Established during `/setup`. These are accuracy and positioning constraints, not style preferences.
+
+- **Never state an aggregate years-of-experience figure.** Not 8, not 6.5, not 2 — see Professional Experience above. Dates on the page, arithmetic left to the reader.
+- **Never claim he designed the gear project's algorithm approach or selected HRNet.** He led the data strategy. Both claims are in the source CV and both are false.
+- **The DeepBlue role is a pivot, not a peak.** Do not present it as two years of a working ML engineer.
+- **Omit age.** The source CV listed 30. Normal in China, a liability in Australia.
+- **Omit GitHub** (https://github.com/LeoWinston-9596) until it holds something worth showing. It is currently forks and undescribed course repos; a hiring manager who clicks finds nothing that supports the CV. Revisit once `tax-helper` is pinned and a vision project is up.
+- **Use PTE 71, never CET-6.**
+- **Lead with the Ping An OCR system.** Scale, a recognisable client, a hard reliability number. It is the best material in the profile and the source CV buried it.
+- **Surface the Ping An association wherever truthful.** Farben, DeepBlue and Kangni have no brand equity in Australia. Ping An Group is the only internationally recognisable anchor.
+- **Keep Hongtu scoped to his contributions.** Two months on an in-flight project. Never imply end-to-end ownership of the 96%/93% results.
+- **Do not claim cloud, MLOps, NLP or LLM experience.** Awareness of ChatGPT/SAM is not experience.
+- **Do not claim teamwork, leadership, or stakeholder skills** without a real example. None are evidenced in any source document.
 
 ## Verification Checklist
 After creating or updating a CV or cover letter, re-read the generated file and verify **all** of the following before presenting to the user. Report the results as a pass/fail checklist.
@@ -98,6 +156,10 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 - [ ] All claims match actual profile (CLAUDE.md / candidate profile) - no fabricated skills, experience, or achievements
 - [ ] Job titles, dates, company names, and locations are correct
 - [ ] Contact details are correct
+- [ ] **No aggregate years-of-experience figure appears anywhere** (not 8, not 6.5, not 2)
+- [ ] Gear project bullets claim the **data strategy only** - no "designed the algorithm approach", no "selected HRNet"
+- [ ] DeepBlue is not framed as two years of a fully-formed ML engineer
+- [ ] Hongtu bullets are scoped to his contributions, not the project's headline results
 - [ ] All company-specific claims (partnerships, products, technology, expansions) have been independently verified via WebFetch/WebSearch - do not trust reviewer agent research without verification
 
 ### Targeting

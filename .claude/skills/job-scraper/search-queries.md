@@ -1,81 +1,138 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
+Configured for Zhijia Zhang — ML / computer vision, Wollongong + Sydney + Australia-wide remote.
+
+## Work-rights gate (apply before anything else)
+
+This is a **hard filter**, not a ranking signal. See `CLAUDE.md` for the full table.
+
+| Role shape | Verdict |
+|-----------|---------|
+| Start date **Dec 2026 or later** (grad programs, deferred starts) | **PASS** — highest priority, and recruiting now |
+| Part-time / internship within **48h per fortnight**, starting before Dec 2026 | **PASS** |
+| **Full-time ongoing, starting before Dec 2026** | **FAIL** — but surface it anyway if the fit is strong; employers often defer a start date |
+
+Unrestricted work rights during scheduled course breaks; 48h/fortnight during session. Current break ends 26 Jul 2026.
 
 ## Installed portal CLIs (primary for `/scrape`)
 
-`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Shipped country-agnostic CLIs include `linkedin-search` and `freehire-search`; Danish demos and any skill you add with `/add-portal` are included the same way. You do **not** need a matching `site:` line below for those CLIs to run.
+`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Shipped country-agnostic CLIs include `linkedin-search` and `freehire-search`; the Danish demos (Jobindex, Jobbank, Jobdanmark, Jobnet) ship too but are **not relevant to this profile** — ignore their results.
 
-The `site:` query templates in this file are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
+The `site:` query templates below are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
+
+**Worth scaffolding with `/add-portal`:** `seek.com.au` is the dominant Australian job board and has no CLI skill yet. Until it does, the `site:seek.com.au` fallback queries below carry the load. This is the single highest-value addition to this setup.
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by `linkedin-search` CLI
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary:
+- **seek.com.au** — Australia's largest general job board. No CLI yet; use `site:` fallback or run `/add-portal`.
+- **linkedin.com/jobs** — filter: Wollongong / Sydney / New South Wales / Australia (Remote); also covered by the `linkedin-search` CLI
+- **au.indeed.com** — second general board, decent ML coverage
+- **grad-programs**: `gradconnection.com.au`, `prosple.com/au` — Australian graduate program aggregators. **High priority given the Dec 2026 transition.**
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Direct `site:` searches against target employers
 
 ## Query Categories
 
-Queries are grouped by priority. Each query should be combined with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Combine with location terms: `Wollongong`, `Sydney`, `NSW`, `Remote Australia`.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
-
-These match your strongest and most desired career direction.
+### Priority 1: Machine Learning / Computer Vision (core direction)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_COUNTRY]
+site:seek.com.au "machine learning engineer" Sydney
+site:seek.com.au "computer vision" engineer Sydney OR Wollongong
+site:seek.com.au "machine learning" intern OR internship Sydney
+site:linkedin.com/jobs "machine learning engineer" "New South Wales"
+site:linkedin.com/jobs "computer vision engineer" Australia
+site:au.indeed.com "computer vision" PyTorch Sydney
+site:seek.com.au "deep learning" engineer Sydney
+site:linkedin.com/jobs "ML engineer" Sydney part-time OR internship
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
+### Priority 2: OCR / Document AI / Medical Imaging (domain expertise — where he is strongest)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:seek.com.au OCR "document" extraction Australia
+site:seek.com.au "document AI" OR "intelligent document processing" Australia
+site:linkedin.com/jobs OCR engineer Australia
+site:seek.com.au "medical imaging" machine learning Sydney
+site:seek.com.au "healthtech" OR "medtech" "machine learning" Sydney
+site:linkedin.com/jobs "computer vision" healthcare Australia
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
-
-Adjacent roles you could pivot into.
+### Priority 3: Industrial / Manufacturing Vision (his rare combination — mechanical background + defect detection)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:seek.com.au "defect detection" OR "visual inspection" machine learning Australia
+site:seek.com.au "machine vision" engineer NSW
+site:seek.com.au "computer vision" manufacturing OR mining Australia
+site:linkedin.com/jobs "quality inspection" "deep learning" Australia
 ```
 
-### Priority 4: Broader Technical / Consulting
+This category is under-served and worth more attention than its volume suggests. Australian mining and manufacturing tech firms need vision engineers who understand the physical domain, and very few candidates have both.
 
-Wider net for general technical roles.
+### Priority 4: Graduate Programs (Dec 2026 / 2027 starts — pursue now)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:gradconnection.com.au "machine learning" OR "data science" 2027
+site:gradconnection.com.au software engineer graduate program 2027 Sydney
+site:prosple.com/au graduate program engineering 2027 Sydney
+site:seek.com.au "graduate program" "machine learning" OR "data" 2027
+site:linkedin.com/jobs "graduate software engineer" Sydney 2027
 ```
+
+Australian grad programs recruit **6-12 months ahead**, so 2027 intakes are opening now. These sidestep the visa cap entirely because the start date lands after the 485 begins. Do not deprioritise these because the start date feels distant.
+
+### Priority 5: Broader Python / Data (wider net, part-time viable)
+
+```
+site:seek.com.au python developer part-time Sydney OR Wollongong
+site:seek.com.au "data engineer" OR "data scientist" Wollongong
+site:linkedin.com/jobs python engineer remote Australia part-time
+site:seek.com.au "python" "machine learning" contract Australia
+site:seek.com.au "AI engineer" Sydney
+```
+
+### Priority 6: Local / University-adjacent (Wollongong)
+
+```
+site:seek.com.au Wollongong "machine learning" OR "data" OR python
+uow.edu.au careers research assistant machine learning
+site:linkedin.com/jobs Wollongong engineer
+```
+
+Small volume, but no commute and a UOW connection already exists. Research-assistant roles at UOW are also one of the few realistic routes to fixing the empty publications and references sections.
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+- **Wollongong / Illawarra** — ideal, no commute
+- **Sydney** — acceptable, on-site or hybrid (~1.5h by train from Wollongong; verify he is willing to do this daily for any 5-day on-site role)
+- **Remote (Australia-wide)** — acceptable
+- **Sydney South / Sutherland Shire / Campbelltown** — good middle ground, meaningfully shorter commute than the CBD
+- **Melbourne, Brisbane, Perth, Adelaide, Canberra (on-site)** — **FAIL**, will not relocate
+- **Offshore / overseas on-site** — FAIL
+
+## Exclusion Filter
+
+Reject outright (stated deal-breakers):
+- Data entry, data annotation, image labelling, "AI training data" roles. **Screen for these actively** — an OCR and labelme background attracts them, and they are often dressed up with ML-adjacent language.
+- Non-technical roles: support, QA-only, sales engineering, customer success
+- Roles requiring security clearance (Australian citizenship — he is not eligible)
+
+Flag but do not auto-reject:
+- Roles requiring cloud (AWS/GCP/Azure) or MLOps as a hard requirement — a genuine gap, but often listed as nice-to-have. Score honestly; do not filter blind.
+- Roles requiring "Australian experience" — near-universal soft preference, rarely a real gate.
 
 ## Date Filter
 
 Only include jobs posted within the last 14 days, or with an application deadline that has not yet passed. If a posting date cannot be determined, include it but flag as "date unknown".
 
+**Exception:** graduate programs frequently post 6-12 months ahead of the intake. Do not apply the 14-day filter to Priority 4 — judge those on the application closing date instead.
+
 ## Adapting Queries
 
 If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- "/scrape [focus_area]" -> relevant category queries + custom focus-specific queries
+- `/scrape internship` -> Priority 1 and 5 internship queries + custom part-time-viable searches
+- `/scrape graduate` -> Priority 4, ignoring the 14-day date filter
+- `/scrape vision` -> Priority 1, 2 and 3

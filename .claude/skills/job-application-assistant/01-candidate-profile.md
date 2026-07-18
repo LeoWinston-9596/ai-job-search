@@ -4,61 +4,121 @@ framework_version: 1.0.0
 
 # Candidate Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all sections will be filled with your actual information -->
-
 ## Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_ADDRESS]
-- **Phone:** [YOUR_PHONE]
-- **Email:** [YOUR_EMAIL]
-- **LinkedIn:** [YOUR_LINKEDIN_URL]
-- **GitHub:** [YOUR_GITHUB_URL]
-- **Languages:** [YOUR_LANGUAGES with proficiency levels]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **Constraints:** [YOUR_COMMUTE_OR_LOCATION_CONSTRAINTS]
+- **Name:** Zhijia Zhang (张志佳)
+- **Location:** Wollongong, NSW, Australia
+- **Phone:** 0422 892 340
+- **Email:** leowinston9596@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/zhijiazhang-710043330
+- **GitHub:** https://github.com/LeoWinston-9596 — **not CV-ready.** Currently two forks (matplotlib, gstack), two undescribed course repos (933, 935), shakespeare-bot, and tax-helper. No bio, no pinned repos, nothing in ML or computer vision. Linking it today undercuts the CV's claims rather than supporting them. Omit from CV output until there is a vision/ML project worth showing.
+- **Languages:** Mandarin (native), English (PTE Academic 71 overall; CET-6). Use PTE in Australian applications — CET-6 is a Chinese domestic exam and carries no recognition with Australian employers.
+- **Status:** Master's student, University of Wollongong (graduating Dec 2026). Previously 6.5 years full-time engineering in China (Jul 2018 – Dec 2024).
+- **Constraints:** Wollongong base. Sydney on-site acceptable. Australia-wide remote acceptable. On-site roles in other capitals are a location FAIL.
+
+### Work rights (verify against Home Affairs / UOW before relying on this)
+| Period | Rights |
+|--------|--------|
+| Until 26 Jul 2026 | Unrestricted (scheduled course break) |
+| 26 Jul 2026 – Dec 2026 | 48 hours/fortnight (session in progress) |
+| Dec 2026 onward | Unrestricted (485 Temporary Graduate visa) |
+
+The pre-26-Jul window is too short to support an ongoing full-time role, since the cap resumes mid-employment. Treat 48h/fortnight as the operative constraint for any role starting before Dec 2026. Roles with a **start date of Dec 2026 or later are unconstrained** — graduate programs and deferred-start roles should be pursued now.
 
 ## Education
 
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
-| [DEGREE] | [YEARS] | [INSTITUTION] | [TOPICS] |
+| Master of Computer Science, Machine Learning and Big Data | Mar 2025 – Dec 2026 | University of Wollongong, NSW, Australia | Machine learning, deep learning, computer vision, big-data engineering |
+| Bachelor of Engineering, Mechanical Engineering | Sep 2014 – Jul 2018 | Dalian Jiaotong University, Dalian, China | Mechanical engineering |
 
 ## Professional Experience
 
-### [JOB_TITLE] - [COMPANY] ([START] - [END])
-[LOCATION]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_1]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_2]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_3]
+Approximately 6 years 6 months of total professional employment (Jul 2018 – Dec 2024), of which **only roughly 2 to 2.5 years is computer-related work**.
 
-<!-- Add more roles as needed -->
+**Never state an aggregate years figure on any document.** The breakdown:
+
+| Role | Period | Length | Computer work? |
+|------|--------|--------|----------------|
+| Kangni — Mechanical Engineer | Jul 2018 – Jun 2021 | 3y | No |
+| DeepBlue — Algorithm Engineer | Jun 2021 – Jul 2023 | 2y1m | **Partly** — approximately half learning, half working. A deliberate pivot period, not two years of a working ML engineer. |
+| Hongtu — Algorithm Engineer | Jul – Aug 2023 | 2m | Yes (contributory) |
+| Farben — Python Engineer | Sep 2023 – Dec 2024 | 1y4m | Yes, fully |
+
+The source CV claimed **8 years**, which is false on its own dates. **6.5 years** is arithmetically true but implies 6.5 years of ML and will collapse under interview questioning. **2 years** throws away three years of real engineering and the industrial domain knowledge that makes this profile unusual in the Australian market. Put the dates on the page and let the reader do their own arithmetic. Lead with what was built.
+
+### Python Engineer (OCR / Computer Vision) - Farben Information Technology (Sep 2023 - Dec 2024)
+Nanjing, China · 1 year 4 months · Placed on-site with the project team at Ping An Technology (Ping An Group)
+
+- Built and maintained an OCR document-parsing pipeline extracting structured data from medical examination reports and lab-test forms, using Python, PaddleOCR and PyTorch
+- Delivered the service to 2,000+ health-screening institutions under Ping An Group, replacing slow and error-prone manual data entry
+- Achieved 98%+ on both accuracy and recall across 99% of processed reports, meeting the reliability bar required for health data
+- Developed the text column-splitting extraction and recognition module; optimised recognition logic and accuracy, improving throughput and data quality
+- Configured and adapted report templates for multiple health-screening institutions, ensuring compatibility across a multi-institution deployment
+
+**This is the strongest asset in the profile.** Scale, a named enterprise client, and a hard reliability number. Lead with it.
+
+### Algorithm Engineer - Nanjing Hongtu AI Technology Research Institute (Jul 2023 - Aug 2023)
+Nanjing, China · 2 months
+
+Joined an **already in-flight** skin-imaging diagnostic project (facial freckles, pigmentation, oil, acne, wrinkles, syphilis). Contributions during this window:
+
+- Contributed to deep-learning work on syphilis positive/negative classification and titre calculation; annotated positive/negative data with labelme; applied cropping, masking and contour detection in preprocessing; worked on PyTorch/YOLO model training, testing and tuning
+- Contributed to freckle, pigmentation and oil detection: OpenCV adaptive thresholding for binarisation, morphological dilation and erosion, area-based filtering to reject interference regions
+
+**Scope discipline:** the project's headline results (96%+ syphilis classification, 93% titre, 90%+ detection) belong to the project, not to two months of individual work. Never phrase these as personally delivered end-to-end. If a bullet implies sole ownership, soften it.
+
+### Algorithm Engineer - DeepBlue Technology (Nanjing) (Jun 2021 - Jul 2023)
+Nanjing, China · 2 years 1 month · **transition period: approximately half learning ML, half working**
+
+Worked on a gear surface defect detection system for Changjiang Gear Factory, replacing subjective and costly manual inspection. **Led parts of the work, not the whole.**
+
+- Developed the data strategy for the defect detection system: generated synthetic defect samples with GAN and OpenCV to correct severe class imbalance in factory-collected data, and applied data augmentation
+- Pre-labelled defect data using morphological methods, then corrected annotations with labelme
+- Contributed to model training, testing and tuning in PyTorch on the deployed HRNet-based system, which reached MIoU 0.94 and a 99% defect detection rate in production
+
+**Scope discipline — the source CV overstated this role in two specific ways. Never restore either:**
+1. It claimed he *"designed the end-to-end algorithm approach ... covering both the data strategy and the model strategy."* He led the **data** strategy only.
+2. It claimed he *"selected HRNet through comparative evaluation."* The architecture decision was **not his**. HRNet may be named as what the system used; it may not be presented as his choice.
+
+**How to frame this role honestly and well:** it is the pivot, and pivots are respectable. He moved out of mechanical engineering and learned ML while doing it, then went on to own real work at Farben. Presenting DeepBlue as two years of a fully-formed ML engineer is both false and unnecessary — the growth curve from here to the Ping An system is the better story.
+
+### Mechanical Engineer - Nanjing Kangni Mechanical & Electrical (Jul 2018 - Jun 2021)
+Nanjing, China · 3 years
+
+- Mechanical engineering role preceding the pivot into machine learning
+- Relevant chiefly as the origin of the manufacturing and industrial-inspection domain understanding applied later at DeepBlue
+
+**Treatment:** keep brief on CVs (1-2 bullets). Its value is the pivot narrative and industrial domain context, not the work itself.
 
 ## Independent Projects
-<!-- Projects outside of employment: freelance, open source, personal -->
-- **[PROJECT_NAME]**: [DESCRIPTION]
+- **tax-helper** (TypeScript): tax estimation and bookkeeping for international students in Australia. The only public repo that reads as genuine independent work. Worth developing and pinning.
 
 ## Technical Skills
 
 ### Programming & ML
-- **[LANGUAGE]** ([PROFICIENCY]): [FRAMEWORKS_AND_LIBRARIES]
-- [OTHER_SKILLS]
+- **Python** (primary, fluent): PyTorch, scikit-learn, OpenCV, PaddleOCR
+- **Object detection:** YOLO family, R-CNN family
+- **Semantic segmentation:** UNet, HRNet, Hourglass, DeepLabV3
+- **Image classification:** VGG, ResNet, MobileNet
+- **Generative:** GAN (applied to synthetic defect-sample generation for class imbalance)
+- **Inference / deployment:** ONNX, TensorRT (familiar)
+- **Awareness only:** large-model applications (ChatGPT, SAM). Do not present as working experience.
 
 ### Domain Expertise
-- [DOMAIN_1]
-- [DOMAIN_2]
+- Medical document OCR and healthcare data extraction (production, at enterprise scale)
+- Industrial visual inspection and manufacturing defect detection (production)
+- Medical imaging / diagnostic support (contributory)
 
 ### Software & Tools
-- [TOOL_LIST]
+- git, Docker, Django, labelme, Linux (command-line familiarity)
 
 ## Publications
-<!-- List peer-reviewed publications, if any -->
-1. [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL]. [DOI_LINK]
+None.
 
 ## Awards
-- [AWARD] - [EVENT] ([YEAR])
+None. (Source CV lists CET-6 under certifications; PTE Academic 71 is the credential that matters in Australia.)
 
 ## References
-- [NAME], [TITLE], [COMPANY] ([EMAIL], [PHONE])
+None on record. **This is a real gap** — no reference letters, no LinkedIn recommendations. Former managers at Farben or DeepBlue would be the natural approach, and a recommendation on LinkedIn from either would materially strengthen the profile.
 
 More references available upon request.

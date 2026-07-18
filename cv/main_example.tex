@@ -1,10 +1,25 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Zhijia Zhang
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+%%
+%% RULES ESTABLISHED DURING /setup - see CLAUDE.md "Profile-Specific Rules":
+%%   - NO aggregate years-of-experience figure. Not 8, not 6.5, not 2.
+%%     Total employment is ~6.5y, but only ~2-2.5y is computer work (3y was
+%%     mechanical engineering; DeepBlue was ~half learning). Dates on the page,
+%%     arithmetic left to the reader.
+%%   - Gear project: claim the DATA strategy only. He did NOT design the
+%%     end-to-end algorithm approach and did NOT select HRNet. The source CV
+%%     claimed both. Never restore them.
+%%   - DeepBlue is a pivot period, not two years of a working ML engineer.
+%%   - No age on the CV (normal in China, a liability in Australia).
+%%   - No GitHub link until the profile has a vision/ML project worth showing.
+%%   - PTE 71, never CET-6.
+%%   - Lead with the Ping An OCR system; it is the strongest material here,
+%%     and it is fully his.
+%%   - Hongtu bullets stay scoped to his contributions - he joined an in-flight project.
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
@@ -18,24 +33,25 @@
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
 
 \usepackage[utf8]{inputenc}
+\usepackage{needspace}
 \usepackage{hyperref}
 \hypersetup{
     colorlinks=true,
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Zhijia Zhang - CV},
     pdfpagemode=FullScreen,
 }
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Zhijia}{Zhang}
+\address{Wollongong, NSW, Australia}{}{}
+\phone[mobile]{0422 892 340}
+\email{leowinston9596@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/zhijiazhang-710043330}{LinkedIn}}
 
 \begin{document}
 
@@ -43,10 +59,12 @@
 
 % ============================================================
 %     PROFILE STATEMENT
+%     Tailor per role. See 05-cv-templates.md for the three
+%     variants (ML engineer / computer vision / Python-data).
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Machine learning engineer with production computer vision experience. Built and maintained an OCR document-parsing pipeline for medical examination and lab reports, deployed across 2,000+ health-screening institutions under Ping An Group, holding 98\%+ on both accuracy and recall across 99\% of processed reports. Currently completing a Master of Computer Science (Machine Learning and Big Data) at the University of Wollongong, broadening from computer vision into ML systems and big-data engineering, following an earlier career in mechanical engineering.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -56,15 +74,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Machine Learning \& Deep Learning}: PyTorch, scikit-learn. Object detection (YOLO, R-CNN), semantic segmentation (UNet, HRNet, Hourglass, DeepLabV3), image classification (VGG, ResNet, MobileNet), GAN-based synthetic data generation.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Computer Vision \& OCR}: OpenCV, PaddleOCR. Document parsing and structured extraction, industrial surface defect detection, medical imaging. Adaptive thresholding, morphological processing, contour detection.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Python Engineering}: Primary working language. Django, Docker, git, Linux. Model inference and optimisation with ONNX and TensorRT.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Production Reliability}: Building vision systems to a measurable accuracy bar and holding them there at scale. 98\%+ accuracy and recall on health data across 2,000+ institutions.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Data-Constrained Problem Solving}: Correcting severe class imbalance with GAN and OpenCV synthetic sample generation; morphological pre-labelling; annotation pipelines with labelme.
 
 \end{itemize}
 
@@ -76,32 +94,53 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- Farben / Ping An ---
+\needspace{5\baselineskip}
+\item{\cventry{2023--2024}{Python Engineer (OCR / Computer Vision)}{Farben Information Technology}{Nanjing, China}{}{\vspace{1pt}
+Placed on-site with the project team at Ping An Technology (Ping An Group).
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
+    \item Built and maintained an OCR document-parsing pipeline extracting structured data from medical examination reports and lab-test forms, using Python, PaddleOCR and PyTorch
+    \item Delivered the service to 2,000+ health-screening institutions under Ping An Group, replacing slow and error-prone manual data entry
+    \item Achieved 98\%+ on both accuracy and recall across 99\% of processed reports, meeting the reliability bar required for health data
+    \item Developed the text column-splitting extraction and recognition module; optimised recognition logic and accuracy, improving throughput and data quality
+    \item Configured and adapted report templates across multiple institutions, ensuring compatibility in a multi-institution deployment
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- Hongtu ---
+% NOTE: joined an in-flight project. Do not imply end-to-end ownership.
+\needspace{5\baselineskip}
+\item{\cventry{2023}{Algorithm Engineer}{Nanjing Hongtu AI Technology Research Institute}{Nanjing, China}{}{\vspace{1pt}
+Contributed to an established skin-imaging diagnostic project.
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
+    \item Contributed to deep-learning work on syphilis positive/negative classification and titre calculation: labelme annotation, image cropping, masking and contour detection, and PyTorch/YOLO model training, testing and tuning
+    \item Contributed to freckle, pigmentation and oil detection using OpenCV adaptive thresholding, morphological dilation and erosion, and area-based filtering to reject interference regions
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- DeepBlue ---
+% NOTE: transition period, ~half learning ML / half working. Led the DATA
+% strategy only. Do NOT claim the end-to-end algorithm design or the HRNet
+% selection - both were in the source CV and both are false.
+\needspace{5\baselineskip}
+\item{\cventry{2021--2023}{Algorithm Engineer}{DeepBlue Technology (Nanjing)}{Nanjing, China}{}{\vspace{1pt}
+Gear surface defect detection for Changjiang Gear Factory, replacing subjective and costly manual inspection.
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
+    \item Developed the data strategy: generated synthetic defect samples with GAN and OpenCV to correct severe class imbalance in factory-collected data, and applied data augmentation
+    \item Pre-labelled defect data using morphological methods, then corrected annotations with labelme
+    \item Contributed to model training, testing and tuning in PyTorch on the deployed HRNet-based system, which reached MIoU 0.94 and a 99\% defect detection rate in production across knocks, scratches, pinholes and drag marks
+\end{itemize}}}
+
+\vspace{3pt}
+
+% --- Kangni (pre-pivot, keep brief) ---
+\needspace{4\baselineskip}
+\item{\cventry{2018--2021}{Mechanical Engineer}{Nanjing Kangni Mechanical \& Electrical}{Nanjing, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item Mechanical engineering role preceding a deliberate pivot into machine learning
+    \item Source of the manufacturing and industrial-inspection domain understanding later applied to production defect detection
 \end{itemize}}}
 
 \end{itemize}
@@ -114,14 +153,14 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\needspace{4\baselineskip}
+\item{\cventry{2025--2026}{Master of Computer Science, Machine Learning and Big Data}{University of Wollongong}{NSW, Australia}{}{\vspace{1pt}
+Machine learning, deep learning, computer vision, and big-data engineering.
 }}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2014--2018}{BEng, Mechanical Engineering}{Dalian Jiaotong University}{Dalian, China}{}{\vspace{1pt}
 }}
 
 \end{itemize}
@@ -133,27 +172,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item Mandarin (native), English (PTE Academic 71 overall).
 \end{itemize}
 
 % ============================================================
