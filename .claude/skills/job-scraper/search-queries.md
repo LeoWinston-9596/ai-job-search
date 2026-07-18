@@ -20,12 +20,12 @@ Unrestricted work rights during scheduled course breaks; 48h/fortnight during se
 
 The `site:` query templates below are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
 
-**Worth scaffolding with `/add-portal`:** `seek.com.au` is the dominant Australian job board and has no CLI skill yet. Until it does, the `site:seek.com.au` fallback queries below carry the load. This is the single highest-value addition to this setup.
+**seek.com.au** — the dominant Australian job board — is now covered by the `seek-search` CLI (`.agents/skills/seek-search/`), which `/scrape` picks up automatically. The `site:seek.com.au` queries below remain as a WebSearch fallback for when the CLI is unavailable or for detail pages the CLI cannot fetch (SEEK's robots.txt disallows `/job/` scraping, so use the fallback or a browser to read a full posting).
 
 ## Search Sites
 
 Primary:
-- **seek.com.au** — Australia's largest general job board. No CLI yet; use `site:` fallback or run `/add-portal`.
+- **seek.com.au** — Australia's largest general job board. Covered by the `seek-search` CLI (page-1 search; `site:` fallback below for detail/deeper paging).
 - **linkedin.com/jobs** — filter: Wollongong / Sydney / New South Wales / Australia (Remote); also covered by the `linkedin-search` CLI
 - **au.indeed.com** — second general board, decent ML coverage
 - **grad-programs**: `gradconnection.com.au`, `prosple.com/au` — Australian graduate program aggregators. **High priority given the Dec 2026 transition.**
