@@ -104,18 +104,20 @@ Thin, and knowingly so. No formal assessment, no reference letters, no LinkedIn 
 - Problems where the data itself is the obstacle
 
 ### Target Sectors
-- Machine learning / computer vision roles: any Australian employer with production vision or document-extraction work
+- Machine learning / computer vision roles: any Australian employer with production vision or document-extraction work — **his strongest, most competitive match; lead here**
+- **General software / IT engineering** (scope broadened 2026-07-19): open to any genuine computer/IT technical role — software/backend/full-stack development, data engineering, cloud/DevOps, test automation — and willing to learn a new stack. ML/CV is preferred but not required.
 - Healthcare and medtech: the closest match to the Ping An OCR record
 - Industrial, manufacturing and mining tech: the gear-defect work plus his mechanical background make this a rare combination in Australia
 - Graduate programs (Dec 2026 / 2027 starts): recruiting now on long lead times
 
 ### Deal-breakers
-- Pure data-entry or annotation work (a live risk - an OCR background attracts exactly these)
-- Non-technical or support roles
+- Pure data-entry, annotation, or image-labelling work (a live risk - an OCR/labelme background attracts exactly these)
+- IT support / help-desk / service-desk, and non-technical roles (sales, customer success, manual-QA-only). He wants to build/do IT, not support it — but a "Support Engineer" title that is really software engineering is fine (judge the tasks, not the title).
 - On-site roles outside Wollongong/Sydney
+- **Not a deal-breaker (broadened 2026-07-19):** a non-ML IT role, or an IT role needing a stack he must learn. He is open to any genuine computer/IT technical role. Migration-list recognition is his own concern to verify, not a filter we apply.
 
 ### Career Direction
-General ML engineer within 3-5 years, broadening beyond computer vision. Score vision-only roles with no path outward *lower* on career alignment than their technical match implies.
+General ML engineer within 3-5 years, broadening beyond computer vision — with a general software/IT engineering track an equally acceptable path, especially as an Australian foothold post-485. ML/CV is weighted slightly higher (his differentiator), but non-ML IT/software roles are scored on their own merits and no longer down-scored for not being ML. Willing to learn new stacks for a role that needs them.
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

@@ -26,6 +26,8 @@ How well do the required/preferred skills align with the candidate's capabilitie
 
 **Weak match areas:** NLP and LLMs (awareness of ChatGPT/SAM only, no working experience — do not score these as a match); cloud platforms (AWS/GCP/Azure — absent from every source document); MLOps and CI/CD for models; distributed systems at production scale; research and publication track record (none); SQL and data warehousing (unevidenced)
 
+**General software / IT skills — now in scope (broadened 2026-07-19).** The target is no longer only ML/algorithm work: **any genuine computer/IT technical role counts** (software, backend, full-stack, data engineering, cloud/DevOps, test automation, general development). His Python engineering, Django, Docker, git, Linux and the backend/service fundamentals behind his production systems are real, transferable strengths for these roles — score them as genuine matches, not adjacent guesses. Where a general IT role needs a stack he lacks (a specific cloud, a JS framework, Go/Java, etc.), treat it as a **learnable gap he is willing to close**, not a fundamental mismatch — do not score it like a missing ML core skill.
+
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
 
@@ -50,6 +52,7 @@ Does work history align with what they're looking for?
 - Experience is **narrow as well as short**: essentially one fully-owned production system, plus contributory work on two others. All vision, all extraction/detection shaped. Postings wanting breadth across the ML lifecycle should score well below what the skills list suggests.
 - The **career break** (Dec 2024 → present) is study, not unemployment. No defensive framing needed.
 - **The pivot is an asset, not a liability, in the right posting.** Mechanical engineering plus production defect detection is rare in Australia. In industrial, manufacturing and mining ML, weight it up. Everywhere else, it is three years that do not count.
+- **General software / IT engineering is now in scope (broadened 2026-07-19).** His Farben/Ping An and DeepBlue work was real production **software** engineering in Python, not only model work. For a general developer / backend / data-engineering / cloud role, score experience as **transferable** (adjacent — "would need to make the case"), not "unrelated experience". He is willing to learn a new stack. This does not inflate him to mid-level — the seniority calibration above still holds — but it lifts non-ML IT roles out of the 0–39 floor they used to land in.
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -65,12 +68,14 @@ Does the role and company culture match the behavioral profile?
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
 
-**Location:**
-- Wollongong and Illawarra: PASS
-- Sydney, on-site or hybrid: PASS (accepts the commute)
-- Australia-wide remote: PASS
-- On-site in Melbourne, Brisbane, Perth, Adelaide, Canberra: **FAIL** (will not relocate)
+**Location — the three PASS cases carry equal weight; never rank one above another on geography:**
+- Wollongong and Illawarra: **PASS**
+- Sydney, on-site or hybrid: **PASS** (accepts the commute)
+- **Australia-wide remote: PASS — treated identically to Sydney.** A role advertised as *Remote* / *Work from home* / *Remote (Australia)* passes **even when the employer's office or the posting's stated city is Melbourne, Brisbane, Perth, Adelaide or Canberra.** Judge the **work arrangement**, not the company's HQ city. A remote role at a Melbourne company is a PASS, not a FLAG.
+- On-site or hybrid that **requires physical presence** in Melbourne, Brisbane, Perth, Adelaide, Canberra: **FAIL** (will not relocate). This FAIL applies only when attendance is required — it never applies to a remote role.
 - Frequent international travel: FLAG (discuss with user)
+
+**Geography never touches the weighted score, and remote is scored exactly like Sydney.** Location is Pass/Fail only. A remote role and a Sydney role with identical requirements must receive the **same** Technical, Experience, Behavioral and Career-Alignment scores. In particular, remote work does **not** reduce Career Alignment — Australian ML experience and local references are earned on a remote role just as on-site — and the employer's non-Sydney city must never be read as a negative signal on any weighted dimension.
 
 **Work-rights gate (apply this BEFORE scoring anything else — it is a hard filter):**
 
@@ -95,15 +100,18 @@ Does this role advance career goals and contain tasks that energize?
 | 40-59 | Decent job but doesn't build toward career goals |
 | 0-39 | Dead end or backwards step |
 
-**Career goals:**
-- **3-5 years: general ML engineer.** Broaden beyond computer vision into ML systems generally (modelling, pipelines, deployment). Score vision-only roles that offer no path outward *lower* on alignment than their technical match implies, since they deepen an already-deep specialism.
-- **Establish an Australian ML engineering career post-485.** Local experience and local references are the scarce resources; a role that supplies either is worth more than its salary suggests.
-- **Convert internship or part-time into full-time** at the Dec 2026 transition.
-- **Close the cloud and MLOps gap**, which is the largest technical barrier between his current profile and mainstream Australian ML roles.
+**Scope of acceptable roles (broadened 2026-07-19, at the candidate's direction).** He is open to **any genuine computer/IT technical role**, not only ML/algorithm work — software engineering, backend, full-stack, data engineering, cloud/DevOps, test automation, general development all count, and for a role needing skills he doesn't yet have he is **willing to learn** them. **ML/CV is still weighted slightly higher** (his strongest, most competitive match, and the profile leads with it), but a non-ML IT/software technical role is **no longer down-scored on career alignment for not being ML** — score it on its own merits. Migration-list recognition is the candidate's own concern to verify; it is **not** an active scoring filter.
 
-**Deal-breakers (hard):**
-- Pure data-entry or annotation work. A live risk: his OCR background attracts exactly these, and they must be rejected outright.
-- Non-technical or support roles.
+**Career goals:**
+- **3-5 years: general ML engineer**, broadening beyond computer vision into ML systems generally (modelling, pipelines, deployment) — *and* a general software/IT engineering track is an equally acceptable, valued path, especially as an Australian foothold. A vision-only role scores well on technical match but is no longer the only shape that counts as "aligned".
+- **Establish an Australian ML/IT engineering career post-485.** Local experience and local references are the scarce resources; a role that supplies either is worth more than its salary suggests — whether or not it is ML.
+- **Convert internship or part-time into full-time** at the Dec 2026 transition.
+- **Close the cloud and MLOps gap**, the largest technical barrier to mainstream Australian ML roles — a general software/cloud/DevOps role that builds these is directly valuable, not a detour.
+
+**Deal-breakers (hard) — only two families, given the broadened scope above:**
+- **Pure data-entry, data-annotation, or image-labelling work** ("AI training data" roles included). A live risk: his OCR/labelme background attracts exactly these. Reject outright.
+- **IT support / help-desk / service-desk**, and non-technical roles generally (sales, customer success, manual-QA-only). He wants to *build/do* IT, not support it. Caveat: a "Support Engineer" title that is actually production/software engineering is fine — **judge the tasks, not the title.**
+- **Not a deal-breaker (do not reject or down-score):** a non-ML IT role, or an IT role requiring a stack he must learn.
 
 **Motivation filter:** Evaluate not just whether he *can* do the tasks, but whether they will *energize* him.
 - **Tasks that energize** *(inferred — see the evidential warning in `02-behavioral-profile.md`)*: taking messy real-world data to production reliability; systems with real users and a measurable accuracy bar; hands-on model selection and tuning; problems where the data itself is the obstacle

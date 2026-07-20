@@ -22,6 +22,10 @@ The `site:` query templates below are the **WebSearch fallback** — for portals
 
 **seek.com.au** — the dominant Australian job board — is now covered by the `seek-search` CLI (`.agents/skills/seek-search/`), which `/scrape` picks up automatically. The `site:seek.com.au` queries below remain as a WebSearch fallback for when the CLI is unavailable or for detail pages the CLI cannot fetch (SEEK's robots.txt disallows `/job/` scraping, so use the fallback or a browser to read a full posting).
 
+**gradconnection.com.au** (now **SEEK Grad**) — the main Australian graduate/internship/entry-level board — is covered by the `gradconnection-search` CLI (`.agents/skills/gradconnection-search/`), auto-discovered by `/scrape`. It exposes **no posting date** (grad programs post far ahead), so it **ignores `--jobage`** — filter by `--query` and judge on the closing date. `detail` needs the full posting URL. The `site:gradconnection.com.au` queries below remain a WebSearch fallback.
+
+**prosple.com/au** — **no CLI (not feasible).** Prosple sits behind a Cloudflare JavaScript challenge: every URL returns an HTTP 202 JS-gate page to any plain HTTP client (including `bun`'s `fetch`), which a zero-dependency CLI cannot pass. Use the `site:au.prosple.com` WebSearch fallback queries only.
+
 ## Search Sites
 
 Primary:
@@ -77,21 +81,29 @@ This category is under-served and worth more attention than its volume suggests.
 ```
 site:gradconnection.com.au "machine learning" OR "data science" 2027
 site:gradconnection.com.au software engineer graduate program 2027 Sydney
-site:prosple.com/au graduate program engineering 2027 Sydney
+site:au.prosple.com graduate program engineering OR software OR "data" 2027 Sydney
+site:au.prosple.com "machine learning" OR "software engineer" internship OR graduate
 site:seek.com.au "graduate program" "machine learning" OR "data" 2027
 site:linkedin.com/jobs "graduate software engineer" Sydney 2027
 ```
 
 Australian grad programs recruit **6-12 months ahead**, so 2027 intakes are opening now. These sidestep the visa cap entirely because the start date lands after the 485 begins. Do not deprioritise these because the start date feels distant.
 
-### Priority 5: Broader Python / Data (wider net, part-time viable)
+### Priority 5: General Software & IT Engineering (broadened scope — any genuine IT technical role)
+
+Scope broadened 2026-07-19: he is open to **any computer/IT technical role**, not only ML — software/backend/full-stack development, data engineering, cloud/DevOps, test automation — and is willing to learn a new stack. ML/CV stays Priority 1 (his strongest, most competitive match), but these are now **first-class targets**, not just a "wider net". **Exclude IT support / help-desk and data-annotation roles only** (see Exclusion Filter).
 
 ```
-site:seek.com.au python developer part-time Sydney OR Wollongong
-site:seek.com.au "data engineer" OR "data scientist" Wollongong
-site:linkedin.com/jobs python engineer remote Australia part-time
-site:seek.com.au "python" "machine learning" contract Australia
-site:seek.com.au "AI engineer" Sydney
+site:seek.com.au "software engineer" Python Sydney OR Wollongong
+site:seek.com.au "backend developer" OR "back end engineer" Python Sydney
+site:seek.com.au "full stack developer" Sydney OR "Remote Australia"
+site:seek.com.au "data engineer" Sydney OR Wollongong OR "Remote Australia"
+site:seek.com.au "python developer" Sydney OR Wollongong OR "Remote Australia"
+site:seek.com.au "graduate software engineer" OR "junior software engineer" Sydney
+site:seek.com.au "DevOps engineer" OR "cloud engineer" graduate OR junior Sydney
+site:linkedin.com/jobs "software engineer" Python "New South Wales"
+site:linkedin.com/jobs "backend engineer" remote Australia
+site:linkedin.com/jobs "data engineer" OR "test automation" Australia
 ```
 
 ### Priority 6: Local / University-adjacent (Wollongong)
@@ -108,17 +120,19 @@ Small volume, but no commute and a UOW connection already exists. Research-assis
 
 - **Wollongong / Illawarra** — ideal, no commute
 - **Sydney** — acceptable, on-site or hybrid (~1.5h by train from Wollongong; verify he is willing to do this daily for any 5-day on-site role)
-- **Remote (Australia-wide)** — acceptable
+- **Remote (Australia-wide)** — acceptable, and **ranked identically to Sydney** (equal PASS). A role advertised as *Remote* / *Work from home* passes even when the employer is based in Melbourne, Brisbane, Perth, Adelaide or Canberra — **judge the work arrangement, not the company's HQ city.** Do not FLAG or down-rank a remote role because the company sits in a non-relocatable city.
 - **Sydney South / Sutherland Shire / Campbelltown** — good middle ground, meaningfully shorter commute than the CBD
-- **Melbourne, Brisbane, Perth, Adelaide, Canberra (on-site)** — **FAIL**, will not relocate
+- **Melbourne, Brisbane, Perth, Adelaide, Canberra — on-site or hybrid requiring attendance** — **FAIL**, will not relocate. This applies only when physical presence is required; it never applies to a remote role at a company in those cities.
 - **Offshore / overseas on-site** — FAIL
 
 ## Exclusion Filter
 
 Reject outright (stated deal-breakers):
 - Data entry, data annotation, image labelling, "AI training data" roles. **Screen for these actively** — an OCR and labelme background attracts them, and they are often dressed up with ML-adjacent language.
-- Non-technical roles: support, QA-only, sales engineering, customer success
+- **IT support / help-desk / service-desk**, and non-technical roles: sales, customer success, manual-QA-only. He wants to build/do IT, not support it. (A "Support Engineer" title that is actually software/production engineering is fine — judge the tasks, not the title.)
 - Roles requiring security clearance (Australian citizenship — he is not eligible)
+
+**In scope (do NOT reject):** general (non-ML) software, backend, full-stack, data, cloud/DevOps and test-automation engineering roles are now first-class targets — see Priority 5. An IT role needing a stack he must learn is fine. Migration-list recognition is the candidate's own concern, not a filter applied here.
 
 Flag but do not auto-reject:
 - Roles requiring cloud (AWS/GCP/Azure) or MLOps as a hard requirement — a genuine gap, but often listed as nice-to-have. Score honestly; do not filter blind.
