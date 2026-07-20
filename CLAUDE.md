@@ -61,7 +61,8 @@ Full-time ongoing roles starting before Dec 2026 are not viable. Roles starting 
 
 - **Algorithm Engineer** (Jul 2023 - Aug 2023) - **Nanjing Hongtu AI Technology Research Institute** (Nanjing, China)
   - Joined an **already in-flight** skin-imaging diagnostic project; contributed to syphilis classification/titre work and freckle/pigment/oil detection
-  - The project's headline metrics are not his to claim end-to-end - scope all bullets to his contributions
+  - **Cut a detection model's response time by ~30%** via ONNX conversion, lower-resolution inputs and model-variant comparison, holding accuracy within tolerance. Confirmed genuine 2026-07-20. This is his own result (unlike the project's headline metrics) and is the profile's only concrete inference-optimisation number - valuable for edge/embedded/latency-sensitive roles.
+  - The project's *headline* metrics (96%/93%) are not his to claim end-to-end - scope those bullets to his contributions. The 30% latency result is his and may be stated directly.
 
 - **Algorithm Engineer** (Jun 2021 - Jul 2023) - **DeepBlue Technology (Nanjing)** (Nanjing, China)
   - **Transition period: ~half learning ML, half working.** The pivot out of mechanical engineering. Led parts of the work, not the whole.
@@ -77,7 +78,8 @@ Full-time ongoing roles starting before Dec 2026 are not viable. Roles starting 
 - **Secondary:** ONNX, TensorRT, Django, Docker, git, labelme, Linux
 - **Architectures:** YOLO / R-CNN (detection); UNet, HRNet, Hourglass, DeepLabV3 (segmentation); VGG, ResNet, MobileNet (classification); GAN (synthetic data)
 - **Domain:** medical document OCR and healthcare data extraction; industrial visual inspection and defect detection; medical imaging
-- **Genuine gaps (never paper over):** cloud platforms (AWS/GCP/Azure), MLOps, NLP/LLMs (awareness only), SQL/data warehousing, distributed systems, Australian local experience
+- **AI tooling & agentic workflows (real, current practice — see `01-candidate-profile.md`):** builds and iterates with Claude Code, ChatGPT/Codex, and Cursor as daily working tools; designed and runs the multi-agent job-search pipeline in this repo (portal scraping, fit ranking, drafter-reviewer CV/cover-letter generation) as first-hand evidence; regularly adopts new AI skills/workflows to get real things done; currently self-studying to build a personal RAG knowledge base, following Andrej Karpathy's teaching (ongoing, not a delivered project — never claim it as shipped work).
+- **Genuine gaps (never paper over):** cloud platforms (AWS/GCP/Azure), MLOps, NLP/LLM *engineering* (building/fine-tuning/serving LLM products — SAM and general LLM-app awareness only), SQL/data warehousing, distributed systems, Australian local experience. This is distinct from the AI-tooling line above: he doesn't build LLM systems professionally, but he is a genuine, hands-on power-user of AI coding tools.
 
 ### Certifications
 - **PTE Academic** - 71 overall. Use this in Australian applications.
@@ -148,7 +150,8 @@ Established during `/setup`. These are accuracy and positioning constraints, not
 - **Lead with the Ping An OCR system.** Scale, a recognisable client, a hard reliability number. It is the best material in the profile and the source CV buried it.
 - **Surface the Ping An association wherever truthful.** Farben, DeepBlue and Kangni have no brand equity in Australia. Ping An Group is the only internationally recognisable anchor.
 - **Keep Hongtu scoped to his contributions.** Two months on an in-flight project. Never imply end-to-end ownership of the 96%/93% results.
-- **Do not claim cloud, MLOps, NLP or LLM experience.** Awareness of ChatGPT/SAM is not experience.
+- **Do not claim cloud, MLOps, or NLP/LLM *engineering* experience.** He has not built, fine-tuned or served an LLM-based product; SAM/general LLM-app awareness is not experience. This does not cover AI *tooling* use — see the next rule.
+- **Do claim AI tooling and agentic-workflow proficiency — this is real, not a stretch.** He builds and iterates with Claude Code, ChatGPT/Codex, and Cursor daily, and this job-search repository (portal-scraper CLIs, fit ranking, drafter-reviewer CV/cover-letter generation) is first-hand evidence, not a claimed skill. He is also currently self-studying to build a personal RAG knowledge base following Andrej Karpathy's teaching — state this as ongoing self-directed learning, never as delivered/shipped work. Any mention of agentic coding or AI tooling must name **Claude Code** specifically (see Workflow section above), and may also name ChatGPT/Codex and Cursor where it fits naturally.
 - **Do not claim teamwork, leadership, or stakeholder skills** without a real example. None are evidenced in any source document.
 
 ## Verification Checklist

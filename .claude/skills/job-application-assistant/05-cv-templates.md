@@ -1,5 +1,5 @@
 ---
-framework_version: 1.0.0
+framework_version: 1.1.0
 ---
 
 # CV Templates and Tailoring Guide
@@ -136,6 +136,11 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 Reorder and emphasize based on the role. Use bold category labels.
 
 List **5-7 key competencies** in bullet format, tailored to the specific job. For each competency, briefly explain how it adds value to the position.
+
+**Include an AI Tooling / Agentic Workflows bullet on every CV** — this is a real, evidenced skill (see `01-candidate-profile.md`), not filler. Keep it to 1-2 lines:
+> **AI Tooling & Agentic Workflows:** builds and iterates with Claude Code, ChatGPT/Codex and Cursor; designed and runs a multi-agent automation pipeline for this job search (portal scraping, fit ranking, CV/cover-letter drafting with agent review); currently studying RAG/knowledge-base construction (Andrej Karpathy).
+
+Always name **Claude Code** specifically per the CLAUDE.md workflow rule. Never claim the RAG/Karpathy study as a completed or shipped project — it is ongoing self-directed learning. For roles where AI-tool fluency is directly relevant to the posting (software/dev roles, AI-adjacent roles), this bullet can move up in the ordering; for roles where it's peripheral, keep it but let it sit lower.
 
 ### Education
 - Always include your highest degrees

@@ -1,5 +1,5 @@
 ---
-framework_version: 1.0.0
+framework_version: 1.1.0
 ---
 
 # Job Evaluation Framework
@@ -78,6 +78,19 @@ Does the role and company culture match the behavioral profile?
 **Geography never touches the weighted score, and remote is scored exactly like Sydney.** Location is Pass/Fail only. A remote role and a Sydney role with identical requirements must receive the **same** Technical, Experience, Behavioral and Career-Alignment scores. In particular, remote work does **not** reduce Career Alignment — Australian ML experience and local references are earned on a remote role just as on-site — and the employer's non-Sydney city must never be read as a negative signal on any weighted dimension.
 
 **Work-rights gate (apply this BEFORE scoring anything else — it is a hard filter):**
+
+**Step 1 — Citizenship / residency eligibility. Check this FIRST, before the timing table below.** This is a separate gate from visa *timing*, and missing it has produced a wasted application before (Deloitte Data & Analytics, 2026-07-20: scored 61 and fully drafted before the candidate noticed the posting required Australian/NZ citizenship). Read the posting's eligibility or work-rights section verbatim and look for:
+
+| Posting wording | Verdict |
+|-----------------|---------|
+| "Australian citizen", "NZ citizen", "permanent resident", "PR required", "must have full working rights" (where full = citizen/PR) | **FAIL — hard stop.** He is on a student visa moving to a 485. Do not score, do not draft. Report the exact quoted wording to the user. |
+| Security clearance / NV1 / Baseline required | **FAIL** — clearance requires citizenship. |
+| Explicitly names 485 / Temporary Graduate / "international students welcome" / "visa holders" | **PASS** — verified acceptance, note it as a positive. |
+| Silent on citizenship | **PROCEED, but flag as unverified.** Check the employer's own careers or international-student page before drafting — large graduate programs often gate eligibility there rather than in the posting. Big-4, government, defence, banking and telco grad programs are the highest-risk category. |
+
+**Never infer eligibility from an employer's general "we accept international students" page.** Deloitte's page says exactly that, then restricts it to a named list of service lines that excluded the role in question. Confirm the *specific posting or stream* is on the eligible list.
+
+**Step 2 — Visa timing:**
 
 | Role shape | Verdict |
 |-----------|---------|
