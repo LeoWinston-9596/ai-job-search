@@ -4,6 +4,10 @@ You are orchestrating a two-agent job application workflow. The job posting is p
 
 Follow these steps **exactly in order**. Do not skip steps.
 
+**Standing rule — write new facts back to the profile.** If the user confirms, corrects or supplies a fact that is not already in `01-candidate-profile.md` — a metric, a project detail, a skill, a scope correction — update that file in the same turn and bump its `framework_version`. Do not leave it living only in the conversation, in a draft, or in an interview-prep note.
+
+This is not bookkeeping. A fact that exists only in conversation **will be treated as unsupported by a later session and stripped from drafts as a fabrication.** That is exactly what happened on 2026-07-20: a genuine ~30% inference-latency result was deleted from eight documents because the profile had never recorded it, even though it was written down in an interview-prep file. The profile is the single source of truth — anything absent from it does not exist as far as future drafting is concerned.
+
 **Token-efficiency rules for this workflow:**
 - Never re-Read a file whose contents are already in your context from an earlier step. If you read it in Step 1, it is still available in Step 2.
 - When dispatching the reviewer agent, pass draft content **inline in the agent prompt** rather than asking the agent to Read files you already have in memory.

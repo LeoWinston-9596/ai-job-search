@@ -1,5 +1,5 @@
 ---
-framework_version: 1.1.0
+framework_version: 1.2.0
 ---
 
 # Job Evaluation Framework
@@ -79,16 +79,23 @@ Does the role and company culture match the behavioral profile?
 
 **Work-rights gate (apply this BEFORE scoring anything else — it is a hard filter):**
 
-**Step 1 — Citizenship / residency eligibility. Check this FIRST, before the timing table below.** This is a separate gate from visa *timing*, and missing it has produced a wasted application before (Deloitte Data & Analytics, 2026-07-20: scored 61 and fully drafted before the candidate noticed the posting required Australian/NZ citizenship). Read the posting's eligibility or work-rights section verbatim and look for:
+**Step 1 — Legal eligibility to hold the role at all. Check this FIRST, before the timing table below.**
+
+This is a separate gate from visa *timing*: timing asks "can they work the required hours yet?", eligibility asks "are they permitted to hold this job in principle?". A candidate can pass timing and still be categorically excluded. Read the posting's eligibility / work rights / "who can apply" section **verbatim** and classify:
 
 | Posting wording | Verdict |
 |-----------------|---------|
-| "Australian citizen", "NZ citizen", "permanent resident", "PR required", "must have full working rights" (where full = citizen/PR) | **FAIL — hard stop.** He is on a student visa moving to a 485. Do not score, do not draft. Report the exact quoted wording to the user. |
-| Security clearance / NV1 / Baseline required | **FAIL** — clearance requires citizenship. |
-| Explicitly names 485 / Temporary Graduate / "international students welcome" / "visa holders" | **PASS** — verified acceptance, note it as a positive. |
-| Silent on citizenship | **PROCEED, but flag as unverified.** Check the employer's own careers or international-student page before drafting — large graduate programs often gate eligibility there rather than in the posting. Big-4, government, defence, banking and telco grad programs are the highest-risk category. |
+| Names a **citizenship or permanent-residency requirement** ("must be a citizen of X", "permanent resident", "PR required", "full working rights" where the employer defines full as citizen/PR) | **FAIL — hard stop** for any candidate who does not hold that status. Do not score, do not draft. Quote the exact wording back to the user. |
+| Requires a **security clearance** (any level) | **FAIL** in most countries, because clearance is normally gated on citizenship. Verify the specific scheme rather than assuming. |
+| **Explicitly names** the candidate's visa class, or says "international students welcome", "visa holders considered", "we sponsor" | **PASS** — verified acceptance. Record it as a positive; it is a real advantage worth noting in the application. |
+| **Silent** on citizenship or residency | **PROCEED, but mark as unverified.** Check the employer's own careers page or international-applicant page before drafting. |
 
-**Never infer eligibility from an employer's general "we accept international students" page.** Deloitte's page says exactly that, then restricts it to a named list of service lines that excluded the role in question. Confirm the *specific posting or stream* is on the eligible list.
+**Two rules learned the hard way:**
+
+1. **Silence is not permission.** Large graduate programs frequently gate eligibility on their own site rather than in the job ad. Highest-risk categories: professional-services firms (Big 4 and similar), government and defence, banking, telecommunications, and anything touching critical infrastructure.
+2. **A general "we accept international applicants" statement is not role-level permission.** The common pattern is a company-wide welcome followed by a *named list* of the specific programs or service lines it applies to. Confirm the **specific posting or stream** appears on that list. Real case (2026-07-20): a Big-4 Data & Analytics graduate program scored 61 and was fully drafted before the citizenship requirement surfaced; the firm's international-student page did say it accepted non-PR applicants, but only into two named service lines, and Data & Analytics was not one of them.
+
+**Report eligibility failures to the user immediately with the quoted source**, rather than silently dropping the role — they may know something about their own status that the framework does not.
 
 **Step 2 — Visa timing:**
 
