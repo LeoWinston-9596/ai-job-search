@@ -96,6 +96,15 @@ For every candidate:
 - Skip if the URL or company+title combo already exists in `seen_jobs.json`
 - Skip if the company+role already appears in `job_search_tracker.csv`
 
+**Both comparisons must be made on normalised values.** Raw URL equality and raw string equality both fail on the same posting re-listed under a different entry point, and the failure is not cosmetic: a job the user has *already applied to* reappears as a fresh high-scoring match, and they can waste a whole `/apply` cycle — or, on a portal that caps concurrent applications, burn a slot — on a duplicate.
+
+Normalise before comparing:
+
+1. **URL.** Lowercase; drop the scheme, any `www.`/country prefix, query string, fragment and trailing slash. Then strip a **trailing `-<digits>` group from the final path segment**: portals mint `…/some-job-title-2/`, `…-3/`, `…-4/` for the same posting. `…/tiktok-machine-learning-engineer-graduate-trust-and-safety-engineering-2027-start-3/` and `…-start-4/` are one job. Only strip the numeric suffix — never a trailing word, since `…-sydney` and `…-melbourne` are genuinely different postings.
+2. **Company and title.** Lowercase; collapse runs of whitespace; strip punctuation; expand `&` to `and`; drop a trailing parenthetical or bracketed qualifier and any portal tag such as `(SEEK Grad)`. "Trust & Safety" and "Trust and Safety" are the same role, and this specific pair has already caused a duplicate to be ranked first.
+
+Treat a match on **either** normalised key as already-seen. When several raw URLs collapse to one normalised key in a single run, keep one entry and record the others under a `duplicate_urls` list on it rather than storing them as separate jobs — a portal that lists a role under seven slugs should occupy one row, not seven.
+
 ### Step 3: Quick Fit Assessment
 
 For each new job, do a rapid fit check (NOT the full evaluation from `04-job-evaluation.md` - just a quick signal):

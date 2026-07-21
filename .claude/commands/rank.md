@@ -39,6 +39,10 @@ Dispatch parallel `general-purpose` agents via the **Agent tool**, ~5 jobs per a
 
 - Pass each agent everything it needs **inline in the prompt** - the job list (title, company, URL) and a compact scoring rubric extracted from the files you read in Step 1: the strong/moderate/weak skill match areas, direct/adjacent experience domains, behavioral thrive/drain factors, career goals, deal-breakers, and the location constraints. Do **not** make agents re-read the profile files.
 - Agents fetch each posting URL with WebFetch and score **only from actually fetched content**. If a URL is dead, redirects to a listing page, or the posting has expired, the agent marks that job `expired` - it never scores from the title alone and never fabricates posting content.
+- **A portal that blocks WebFetch is not an expired posting.** Some portals return HTTP 403 to WebFetch while their postings are perfectly live. Marking those `expired` silently deletes a whole portal's worth of jobs from the ranking, and because the failure is per-portal rather than per-job, it removes an entire *category* rather than a random sample. Before dispatching, check each portal's `.agents/skills/*/SKILL.md` for a `detail` command and tell the agents to use it for that portal's URLs instead of WebFetch. Known cases:
+  - **`au.gradconnection.com` returns HTTP 403 to WebFetch.** Use `bun run .agents/skills/gradconnection-search/cli/src/cli.ts detail "<url>" --format json`. This portal carries the graduate programs and 2027 intakes - the highest-value shape for a candidate whose work rights open on graduation - so losing it is the most expensive silent failure in this command.
+  - **`au.seek.com` job pages are disallowed to the `seek-search` CLI** (SEEK's robots.txt blocks `/job/`), but WebFetch retrieves them. The CLI's `detail` only returns the canonical URL. Use WebFetch here - the opposite of the GradConnection case.
+  - Instruct agents to only mark a job `expired` when the posting itself shows as closed, or when **both** routes have failed. An agent that reports 403s should trigger a re-fetch pass through the portal's CLI, not acceptance of the result.
 - Scope is triage: posting text vs. rubric. **No company research, no salary lookup, no web searches** - that depth belongs to `/apply`.
 
 Each agent returns a JSON array, one object per job:
@@ -120,7 +124,7 @@ Rules for the presentation:
 
 ## Important Rules
 
-1. **Never rank unfetched postings.** A job whose posting cannot be retrieved is marked expired, not guessed at.
+1. **Never rank unfetched postings.** A job whose posting cannot be retrieved is marked expired, not guessed at. But confirm *why* it could not be retrieved first - a portal-wide fetch block is a tooling failure, not an expired job, and it silently removes a whole category from the ranking. See the fetch-route rules in Step 2.
 2. **Triage depth only.** No company research, no salary lookups, no reviewer agents - `/rank` exists to be cheap enough to run on every scrape batch.
 3. **Deal-breakers veto scores.** A 90-point job that fails a location deal-breaker is excluded, not ranked first.
 4. **Honest scoring.** Gaps are reported per job; a low-scoring posting is presented as such. The score bands and weights come from `04-job-evaluation.md` - if the user disagrees with a ranking, the fix is updating their profile or the framework, not bending scores.
