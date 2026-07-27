@@ -1,5 +1,5 @@
 ---
-framework_version: 1.2.0
+framework_version: 1.3.0
 ---
 
 # Candidate Profile
@@ -19,8 +19,10 @@ framework_version: 1.2.0
 | Period | Rights |
 |--------|--------|
 | Until 26 Jul 2026 | Unrestricted (scheduled course break) |
-| 26 Jul 2026 – Dec 2026 | 48 hours/fortnight (session in progress) |
+| 26 Jul 2026 – Dec 2026 | **48 hours/fortnight (session in progress — confirmed active as of 2026-07-27, not a future date)** |
 | Dec 2026 onward | Unrestricted (485 Temporary Graduate visa) |
+
+**Confirmed 2026-07-27 by Zhijia: the new session has formally started, so the 48-hour/fortnight cap is real, current state.** Application documents should describe it in the present tense ("currently capped at 48 hours/fortnight") rather than framing 26 Jul 2026 as an upcoming boundary — that date has passed.
 
 The pre-26-Jul window is too short to support an ongoing full-time role, since the cap resumes mid-employment. Treat 48h/fortnight as the operative constraint for any role starting before Dec 2026. Roles with a **start date of Dec 2026 or later are unconstrained** — graduate programs and deferred-start roles should be pursued now.
 
@@ -30,6 +32,33 @@ The pre-26-Jul window is too short to support an ongoing full-time role, since t
 |--------|--------|-------------|------------|
 | Master of Computer Science, Machine Learning and Big Data | Mar 2025 – Dec 2026 | University of Wollongong, NSW, Australia | Machine learning, deep learning, computer vision, big-data engineering |
 | Bachelor of Engineering, Mechanical Engineering | Sep 2014 – Jul 2018 | Dalian Jiaotong University, Dalian, China | Mechanical engineering |
+
+### Coursework Detail (Master of Computer Science, Machine Learning and Big Data — UOW)
+
+All Core subjects and the full Machine Learning and Big Data specialisation are completed, plus five named electives. This grounds specific skill claims that otherwise predate any job history in the area. **This is coursework exposure, not production/professional experience — a CV bullet drawing on it should read as foundational knowledge, never as years of applied or job experience.**
+
+**Core (48cp, all completed):**
+- CSIT881 Programming and Data Structures
+- CSIT882 Data Management Systems — relational data model, database design (conceptual → logical schema, normalisation), database programming, concurrency control, data security/integrity. Grounds a truthful "SQL / relational database fundamentals" claim; does not ground production SQL or data-warehousing experience.
+- CSIT883 System Analysis and Project Management
+- CSIT884 Web Development — HTML, CSS, JavaScript, JSON, XML, AJAX, dynamic web pages. Grounds a truthful "web fundamentals" claim; does not ground production front-end/full-stack experience.
+- CSIT985 Strategic Network Design
+- CSIT988 Security, Ethics and Professionalism
+- CSIT998 Professional Capstone Project
+
+**Specialisation — Machine Learning and Big Data (MAJ41903, 18cp, all completed):**
+- CSCI933 Machine Learning Algorithms and Applications
+- CSCI935 Computer Vision Algorithms and Systems
+- CSCI946 Big Data Analytics
+
+**Electives completed:**
+- ISIT929 Concepts and Issues in Healthcare Computing — health informatics concepts, privacy/security, and project management in healthcare computing. Reinforces the medical/healthtech domain fit already established by the Ping An OCR work.
+- CSIT970 Security Essentials
+- CSIT975 Artificial Intelligence and Cybersecurity — applying AI/ML techniques to threat detection and network-anomaly analysis
+- INFO911 Data Mining and Knowledge Discovery — association rules, artificial neural networks, SVMs, tree-based methods, clustering/classification, regression, overfitting and evaluation
+- CSCI926 Software Testing and Analysis — black-box/white-box testing, static analysis, debugging, test automation, QA for web applications. Directly relevant to test-engineering-flavoured roles.
+
+*(Recorded 2026-07-22 from the UOW course handbook at the candidate's request, so this coursework stops reading as a total blank in these areas. Still gate every use against the same-source union and the honesty rules above — foundational coursework, not job experience.)*
 
 ## Professional Experience
 
@@ -119,6 +148,7 @@ This is real, current practice, not a claimed skill — distinct from the NLP/LL
 
 ### Software & Tools
 - git, Docker, Django, labelme, Linux (command-line familiarity)
+- Vercel — used to deploy personal projects (confirmed by candidate 2026-07-22)
 - Claude Code, ChatGPT/Codex, Cursor (see "AI Tooling & Agentic Workflows" above)
 
 ## Publications

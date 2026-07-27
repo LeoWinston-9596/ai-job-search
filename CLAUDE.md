@@ -31,8 +31,10 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 | Period | Rights |
 |--------|--------|
 | Until 26 Jul 2026 | Unrestricted (scheduled course break) |
-| 26 Jul 2026 - Dec 2026 | 48 hours/fortnight (session in progress) |
+| 26 Jul 2026 - Dec 2026 | **48 hours/fortnight (session in progress - confirmed active, not scheduled)** |
 | Dec 2026 onward | Unrestricted (485 Temporary Graduate visa) |
+
+**Confirmed 2026-07-27 by Zhijia: the new session has formally started.** The 48-hour/fortnight cap is current, real state, not a future date on a table. Any "on work rights" language in application documents should speak in the present tense (capped now) rather than describing 26 Jul 2026 as an upcoming boundary.
 
 Full-time ongoing roles starting before Dec 2026 are not viable. Roles starting Dec 2026 or later are unconstrained - Australian graduate programs recruit 6-12 months ahead, so these are open now and should be pursued. Verify conditions with UOW or Home Affairs; this is a search filter, not immigration advice.
 
@@ -75,11 +77,12 @@ Full-time ongoing roles starting before Dec 2026 are not viable. Roles starting 
 
 ### Technical Skills
 - **Primary:** Python, PyTorch, OpenCV, PaddleOCR, scikit-learn
-- **Secondary:** ONNX, TensorRT, Django, Docker, git, labelme, Linux
+- **Secondary:** ONNX, TensorRT, Django, Docker, git, labelme, Linux, Vercel (personal-project deployment)
 - **Architectures:** YOLO / R-CNN (detection); UNet, HRNet, Hourglass, DeepLabV3 (segmentation); VGG, ResNet, MobileNet (classification); GAN (synthetic data)
 - **Domain:** medical document OCR and healthcare data extraction; industrial visual inspection and defect detection; medical imaging
+- **Coursework foundations (Master of Computer Science, UOW — full subject list in `01-candidate-profile.md`):** all Core subjects and the full Machine Learning and Big Data specialisation completed, plus electives. Grounds truthful foundational claims in relational databases/SQL (CSIT882), web fundamentals HTML/CSS/JS (CSIT884), software testing methodology (CSCI926 — relevant to test-engineering roles), data mining (INFO911), healthcare computing concepts (ISIT929), and security (CSIT970/CSIT975). **Coursework exposure, not professional/production experience — never phrase as job history or years of hands-on use.**
 - **AI tooling & agentic workflows (real, current practice — see `01-candidate-profile.md`):** builds and iterates with Claude Code, ChatGPT/Codex, and Cursor as daily working tools; designed and runs the multi-agent job-search pipeline in this repo (portal scraping, fit ranking, drafter-reviewer CV/cover-letter generation) as first-hand evidence; regularly adopts new AI skills/workflows to get real things done; currently self-studying to build a personal RAG knowledge base, following Andrej Karpathy's teaching (ongoing, not a delivered project — never claim it as shipped work).
-- **Genuine gaps (never paper over):** cloud platforms (AWS/GCP/Azure), MLOps, NLP/LLM *engineering* (building/fine-tuning/serving LLM products — SAM and general LLM-app awareness only), SQL/data warehousing, distributed systems, Australian local experience. This is distinct from the AI-tooling line above: he doesn't build LLM systems professionally, but he is a genuine, hands-on power-user of AI coding tools.
+- **Genuine gaps (never paper over):** cloud platforms (AWS/GCP/Azure), MLOps, NLP/LLM *engineering* (building/fine-tuning/serving LLM products — SAM and general LLM-app awareness only), production-scale SQL/data-warehousing experience (coursework covered relational-database design fundamentals via CSIT882 — foundational, not job experience), distributed systems, Australian local experience. This is distinct from the AI-tooling line above: he doesn't build LLM systems professionally, but he is a genuine, hands-on power-user of AI coding tools.
 
 ### Certifications
 - **PTE Academic** - 71 overall. Use this in Australian applications.

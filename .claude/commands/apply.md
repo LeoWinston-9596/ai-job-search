@@ -285,6 +285,16 @@ List the files written:
 
 Tell the user: "Both files are ready for your review. Open them to check the final output before compiling."
 
+### Update the Application Log (`applications_ready.txt`)
+
+If `applications_ready.txt` exists at the repo root, update it as part of finishing this application — do not wait for a separate instruction. It is gitignored personal data, distinct from `job_search_tracker.csv`: the tracker is a structured, machine-parseable record `/rank` and `/outcome` read; this file is a narrative, human-readable running log a person re-reads across sessions to remember what is in flight and what still needs to be said before or during an interview. Keep both in sync, but do not force one file's format onto the other. If the file does not exist, do not create it — it is opt-in, established by the user, not part of the framework's required output.
+
+1. **Find or start today's batch section.** Read the file. If a `本批已投递 (<today's date>)` section already exists (an earlier `/apply` run today), append this application's line to it. Otherwise insert a new dated section at the very top, immediately below the header — newest batch first is the file's established convention.
+2. **Add one line per application**, matching the file's existing format:
+   `<Company> — <Role> - <score if known from a prior /rank pass, otherwise omit> - <URL>`, with `[截止 <date>]` appended when the posting states a deadline. Never invent a score or deadline that isn't already known from this session.
+3. **Update the header's `最后更新` date** and the cumulative `累计: 投递 N · 进行中 N · 已拒 N` line if the file has one, incrementing by this application.
+4. **Only add a `面试前必须确认的事项` entry for this company if something genuinely still needs proactive disclosure.** Check what the drafted cover letter actually says: if a constraint (visa timing, a seniority or degree gap, a location limit) is already written into the letter in full, the interviewer will read it on paper and no interview-prep note is needed. Add an entry only for what is NOT already on paper — e.g. a location choice the application form makes you pick but the letter didn't lock in, or a follow-up question worth preparing for. Do not duplicate what the letter already says.
+
 ### Next Steps
 - **Submitted?** `/outcome <company>` logs it in the tracker and starts the per-application record that `/setup` later uses to calibrate the fit framework.
 - **Interview scheduled?** `/interview` builds a stage-specific prep pack from this posting and the documents you just created.
