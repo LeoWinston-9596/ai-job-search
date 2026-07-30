@@ -24,7 +24,18 @@ framework_version: 1.3.0
 
 **Confirmed 2026-07-27 by Zhijia: the new session has formally started, so the 48-hour/fortnight cap is real, current state.** Application documents should describe it in the present tense ("currently capped at 48 hours/fortnight") rather than framing 26 Jul 2026 as an upcoming boundary — that date has passed.
 
-The pre-26-Jul window is too short to support an ongoing full-time role, since the cap resumes mid-employment. Treat 48h/fortnight as the operative constraint for any role starting before Dec 2026. Roles with a **start date of Dec 2026 or later are unconstrained** — graduate programs and deferred-start roles should be pursued now.
+The pre-Dec-2026 window cannot support an ongoing full-time role, since the cap applies mid-employment. Treat 48h/fortnight as the operative constraint for any role starting before Dec 2026. Roles with a **start date of Dec 2026 or later are unconstrained** — graduate programs and deferred-start roles should be pursued now.
+
+### Target role shapes (set 2026-07-30 by Zhijia — hard filter, applied before scoring)
+
+Four shapes only:
+
+1. **Part-time** (within 48h/fortnight while session is in progress)
+2. **Placement / internship** — university industry placement, vacation programs, co-ops; paid preferred
+3. **Full-time starting Dec 2026 or later**, including explicitly deferred starts
+4. **Graduate programs** (2027 intakes and later) — recruiting now on 6-12 month lead times
+
+**Full-time roles with an immediate or pre-Dec-2026 start are excluded outright**, regardless of fit. The earlier "surface a strong full-time fit anyway, employers often defer" instruction is retired — do not score, draft for, or raise those as near-misses.
 
 ## Education
 

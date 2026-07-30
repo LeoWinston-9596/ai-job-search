@@ -101,14 +101,16 @@ This is a separate gate from visa *timing*: timing asks "can they work the requi
 
 | Role shape | Verdict |
 |-----------|---------|
-| Start date Dec 2026 or later (grad programs, deferred starts) | **PASS** — 485 gives full rights. Actively pursue; AU grad programs recruit 6-12 months ahead, so these are open now. |
-| Part-time / internship within 48h per fortnight, starting before Dec 2026 | **PASS** |
-| Full-time ongoing, starting before Dec 2026 | **FAIL** — breaches the 48h/fortnight cap once session resumes 26 Jul 2026 |
-| Casual/contract work confined to a scheduled course break | PASS in principle, but the current break ends 26 Jul 2026, so this window is effectively closed |
+| Graduate program (2027 intakes and later) | **PASS** — highest priority. AU grad programs recruit 6-12 months ahead, so these are open now. |
+| Full-time with a start date Dec 2026 or later (including explicitly deferred starts) | **PASS** — 485 gives full rights. |
+| Part-time within 48h per fortnight | **PASS** |
+| Placement / internship / vacation program / co-op within 48h per fortnight | **PASS** — paid preferred over unpaid "exposure". |
+| **Full-time ongoing with an immediate or pre-Dec-2026 start** | **FAIL — excluded outright.** Breaches the 48h/fortnight cap, and is now out of the candidate's stated scope. |
+| Casual/contract work confined to a scheduled course break | **FAIL** — the current break ended 26 Jul 2026 and this shape is outside the four target shapes. |
 
-Work rights are unrestricted during scheduled course breaks and capped at 48 hours/fortnight during session. The pre-26-Jul-2026 window cannot support an ongoing full-time role, because the cap resumes mid-employment.
+Work rights are unrestricted during scheduled course breaks and capped at 48 hours/fortnight during session (session is **in progress now**). The pre-Dec-2026 window cannot support an ongoing full-time role, because the cap applies mid-employment.
 
-**Do not silently fail a full-time posting on visa grounds.** If it is otherwise a strong fit, flag it: many employers will defer a start date or convert to part-time for a candidate they want. Surface it and let the user decide.
+**Scope narrowed 2026-07-30 at the candidate's direction.** Only four role shapes are in scope: part-time, placement/internship, full-time starting Dec 2026 or later, and graduate programs. The previous instruction — "do not silently fail a full-time posting; flag strong fits because employers often defer" — is **retired**. A full-time posting with a pre-Dec-2026 start is now dropped: do not score it, do not draft for it, do not present it as a near-miss. The only thing to check before dropping is whether the posting states a Dec-2026-or-later start, in which case it passes.
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -128,7 +130,8 @@ Does this role advance career goals and contain tasks that energize?
 - **Convert internship or part-time into full-time** at the Dec 2026 transition.
 - **Close the cloud and MLOps gap**, the largest technical barrier to mainstream Australian ML roles — a general software/cloud/DevOps role that builds these is directly valuable, not a detour.
 
-**Deal-breakers (hard) — only two families, given the broadened scope above:**
+**Deal-breakers (hard):**
+- **Full-time roles starting before Dec 2026** (added 2026-07-30). Handled by the work-rights gate above; repeated here so it is not treated as a scoring penalty that a strong fit can outweigh.
 - **Pure data-entry, data-annotation, or image-labelling work** ("AI training data" roles included). A live risk: his OCR/labelme background attracts exactly these. Reject outright.
 - **IT support / help-desk / service-desk**, and non-technical roles generally (sales, customer success, manual-QA-only). He wants to *build/do* IT, not support it. Caveat: a "Support Engineer" title that is actually production/software engineering is fine — **judge the tasks, not the title.**
 - **Not a deal-breaker (do not reject or down-score):** a non-ML IT role, or an IT role requiring a stack he must learn.

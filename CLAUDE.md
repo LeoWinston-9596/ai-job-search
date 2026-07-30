@@ -38,6 +38,19 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 Full-time ongoing roles starting before Dec 2026 are not viable. Roles starting Dec 2026 or later are unconstrained - Australian graduate programs recruit 6-12 months ahead, so these are open now and should be pursued. Verify conditions with UOW or Home Affairs; this is a search filter, not immigration advice.
 
+### Target role shapes (set 2026-07-30 by Zhijia — a hard filter, applied before scoring)
+
+Only these four shapes are in scope. Anything else is out, however good the fit:
+
+| Shape | In scope | Notes |
+|-------|----------|-------|
+| **Part-time** | Yes | Must fit within 48h/fortnight while session is in progress |
+| **Placement / internship** | Yes | Includes university industry placement, vacation programs, co-ops — paid preferred |
+| **Full-time starting Dec 2026 or later** | Yes | Deferred start dates count; the start date is what matters, not the posting date |
+| **Graduate programs** (2027 intakes and later) | Yes | Recruiting now on 6-12 month lead times; highest priority |
+
+**Full-time roles with an immediate or pre-Dec-2026 start are now excluded outright.** The previous rule — "surface a strong-fit full-time role anyway, employers often defer" — is **retired**. Do not draft for them, do not rank them, do not raise them as near-misses. The single exception: a posting that *itself* states a start date of Dec 2026 or later, or an explicitly deferred / graduate intake, which is in scope by definition.
+
 ### Education
 - **Master of Computer Science, Machine Learning and Big Data** (Mar 2025 - Dec 2026) - University of Wollongong, NSW
   - Topics: machine learning, deep learning, computer vision, big-data engineering
@@ -115,7 +128,10 @@ Thin, and knowingly so. No formal assessment, no reference letters, no LinkedIn 
 - Industrial, manufacturing and mining tech: the gear-defect work plus his mechanical background make this a rare combination in Australia
 - Graduate programs (Dec 2026 / 2027 starts): recruiting now on long lead times
 
+Sector is the *what*; **Target role shapes** above is the *when and how much* — a sector match with the wrong role shape is still out of scope.
+
 ### Deal-breakers
+- **Full-time roles starting before Dec 2026** (added 2026-07-30) - out of scope, not a near-miss. See Target role shapes above.
 - Pure data-entry, annotation, or image-labelling work (a live risk - an OCR/labelme background attracts exactly these)
 - IT support / help-desk / service-desk, and non-technical roles (sales, customer success, manual-QA-only). He wants to build/do IT, not support it — but a "Support Engineer" title that is really software engineering is fine (judge the tasks, not the title).
 - On-site roles outside Wollongong/Sydney
