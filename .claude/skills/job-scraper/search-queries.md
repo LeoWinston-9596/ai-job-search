@@ -168,6 +168,7 @@ Reject outright (stated deal-breakers):
 **In scope (do NOT reject):** general (non-ML) software, backend, full-stack, data, cloud/DevOps and test-automation engineering roles are now first-class targets — see Priority 5. An IT role needing a stack he must learn is fine. Migration-list recognition is the candidate's own concern, not a filter applied here.
 
 Flag but do not auto-reject:
+- **Year-of-study requirements** ("penultimate year", "a semester remaining after the placement", "graduating after <date>"). He graduates Dec 2026 and fails these literally. **Never exclude on this alone** (set 2026-08-01) — these criteria are applied loosely and waived for strong candidates. Score, draft, and flag the mismatch as a stated risk. Note this does *not* rescue a posting that also fails the citizenship/PR gate.
 - Roles requiring cloud (AWS/GCP/Azure) or MLOps as a hard requirement — a genuine gap, but often listed as nice-to-have. Score honestly; do not filter blind.
 - Roles requiring "Australian experience" — near-universal soft preference, rarely a real gate.
 

@@ -97,6 +97,15 @@ This is a separate gate from visa *timing*: timing asks "can they work the requi
 
 **Report eligibility failures to the user immediately with the quoted source**, rather than silently dropping the role — they may know something about their own status that the framework does not.
 
+**Step 1b — Year-of-study requirements are a SOFT FLAG, never a hard stop (set 2026-08-01 by Zhijia).**
+
+Many internships and vacation programs ask for "penultimate year" students, or for a semester of study remaining after the placement ends. Zhijia graduates December 2026, so he fails these on a literal reading. **Do not exclude on this basis.** His instruction: *"年级门槛的不要把他剔除,尝试总是没问题的"* — trying costs one set of documents, and these criteria are routinely applied loosely, waived for strong candidates, or paired with a graduate-role conversion the employer would rather fill.
+
+- Score and draft normally. Note the mismatch in the application where it is natural, without apologising for it.
+- Flag it to the user as a known risk alongside the score, so the odds are explicit.
+- This is **distinct from the citizenship/PR gate above**, which remains a hard stop. A posting that fails on citizenship *and* year of study is still excluded — on citizenship.
+- Roles previously dropped on year-of-study alone (Amazon SDE Intern, Visagio, Macquarie) were reinstated under this rule.
+
 **Step 2 — Visa timing:**
 
 | Role shape | Verdict |
