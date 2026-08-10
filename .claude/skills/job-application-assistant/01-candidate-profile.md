@@ -21,6 +21,9 @@ framework_version: 1.3.0
 | Until 26 Jul 2026 | Unrestricted (scheduled course break) |
 | 26 Jul 2026 – Dec 2026 | **48 hours/fortnight (session in progress — confirmed active as of 2026-07-27, not a future date)** |
 | Dec 2026 onward | Unrestricted (485 Temporary Graduate visa) |
+| Dec 2026 – approx Dec 2029 | **Unrestricted for three full years** — 485 base term plus the regional extension |
+
+**The 485 runs three years, not two (confirmed 2026-08-10 by Zhijia).** He studied at UOW in **Wollongong, a designated regional area**, which makes him eligible for the extra year available to regional graduates, and he intends to apply for it. Multi-year fixed-term appointments are therefore fully in scope: a three-year term is covered. State the coverage plainly in applications instead of hedging. His own to verify with Home Affairs; policy can change.
 
 **Confirmed 2026-07-27 by Zhijia: the new session has formally started, so the 48-hour/fortnight cap is real, current state.** Application documents should describe it in the present tense ("currently capped at 48 hours/fortnight") rather than framing 26 Jul 2026 as an upcoming boundary — that date has passed.
 

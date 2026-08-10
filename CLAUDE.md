@@ -33,6 +33,11 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 | Until 26 Jul 2026 | Unrestricted (scheduled course break) |
 | 26 Jul 2026 - Dec 2026 | **48 hours/fortnight (session in progress - confirmed active, not scheduled)** |
 | Dec 2026 onward | Unrestricted (485 Temporary Graduate visa) |
+| Dec 2026 - approx Dec 2029 | **Unrestricted for a full three years** - 485 base term plus the regional extension (see below) |
+
+**485 runs three years, not two (confirmed 2026-08-10 by Zhijia).** He studied at UOW in **Wollongong, a designated regional area**, which makes him eligible for the additional year available to regional graduates on top of the base 485 term. He intends to apply for it. **Treat three years of unrestricted work rights from December 2026 as the working assumption**, and say so plainly in applications rather than hedging.
+
+This matters more than it looks: multi-year fixed-term roles (the University of Sydney AI Graduate post is a **three-year** term) are fully in scope and should not be flagged as a visa risk. Do not write "happy to discuss the visa timeline" on a three-year appointment; state the coverage. Still his own to verify with Home Affairs, and policy can change - never present it as immigration advice.
 
 **Confirmed 2026-07-27 by Zhijia: the new session has formally started.** The 48-hour/fortnight cap is current, real state, not a future date on a table. Any "on work rights" language in application documents should speak in the present tense (capped now) rather than describing 26 Jul 2026 as an upcoming boundary.
 
