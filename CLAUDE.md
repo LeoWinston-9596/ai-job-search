@@ -168,6 +168,14 @@ Sector is the *what*; **Target role shapes** above is the *when and how much* �
 - **Embedded** — no C/C++, no microcontrollers, no RTOS, no PCB work. The bridge is real but indirect: a mechanical engineering degree, three years at a manufacturing company, and vision models deployed against a live production line. Score entry-level and expect to be beaten by anyone with genuine firmware experience.
 - **Games / multimedia** — no game engines, no graphics programming, no games experience of any kind. The only honest bridge is image and video processing: OpenCV, detection, segmentation, and the ONNX inference-latency work. That maps to the *multimedia* half far better than the *games* half. Do not claim games capability.
 
+### Role shape on this branch: immediate-start roles are back in scope (set 2026-08-11)
+
+**On `explore/new-direction` only, the immediate-start exclusion is lifted.** Zhijia's instruction: roles that fit the sector and the function but require an immediate start are to be included, not dropped. This suspends, for this branch, the rule adopted 2026-07-30 that excluded full-time roles starting before Dec 2026. The main line is unchanged.
+
+**The underlying constraint has not gone away, and applications must not pretend otherwise.** He is capped at 48 hours per fortnight until his degree completes in December 2026, and is unrestricted from then under the 485. So for an immediate-start role, every application must state the availability position plainly: currently 48 hours/fortnight, full-time from December 2026, and open to discussing a part-time start or a deferred start. Do not imply immediate full-time availability, and do not bury the timing.
+
+This is a deliberate trade: he would rather be in the conversation on a strong role and negotiate the start than be filtered out by his own search. Treat the timing as a disclosed condition, not a disqualification.
+
 ### Entry strategy on this branch: any door in (set 2026-08-11)
 
 **A graduate program is not the goal here.** Zhijia's instruction: *"我可以不需要找 grad,只要有机会进入到这个公司即可,不管是实习生、part time 我都可以。先去接触,然后再想下一步"*. Getting inside the company is the objective; the shape of the first engagement is negotiable and the second step is a later problem.
