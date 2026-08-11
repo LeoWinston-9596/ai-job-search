@@ -28,6 +28,14 @@ How well do the required/preferred skills align with the candidate's capabilitie
 
 **General software / IT skills — now in scope (broadened 2026-07-19).** The target is no longer only ML/algorithm work: **any genuine computer/IT technical role counts** (software, backend, full-stack, data engineering, cloud/DevOps, test automation, general development). His Python engineering, Django, Docker, git, Linux and the backend/service fundamentals behind his production systems are real, transferable strengths for these roles — score them as genuine matches, not adjacent guesses. Where a general IT role needs a stack he lacks (a specific cloud, a JS framework, Go/Java, etc.), treat it as a **learnable gap he is willing to close**, not a fundamental mismatch — do not score it like a missing ML core skill.
 
+**Branch `explore/new-direction` (set 2026-08-11): scoring in-house IT roles at mid-sized energy and industrial companies.** Reweight as follows for postings that fit that target; leave every other posting scored as above.
+
+- **The mechanical engineering degree and the three years at Nanjing Kangni score as a STRENGTH, not as pre-pivot ballast.** A 50-person industrial firm hiring its first real IT person is choosing between people who understand computing and people who understand the business. He is both, and almost nobody in the applicant pool will be. Weight this up explicitly; the main-line instruction to keep Kangni to one or two bullets does not apply here.
+- **ML/CV depth becomes a differentiator rather than the core.** Score it as "can add AI where it genuinely helps", not as the job. Do not down-score a posting for having no ML content.
+- **Score the genuine gaps honestly and do not let the industrial fit paper over them.** He has no professional systems administration, networking operations, Active Directory / Entra ID, SSO, RBAC design, endpoint management, ITSM or vendor-management experience. On a sole-IT role these are the daily work, not the periphery. A posting demanding a working sysadmin from day one should score low on Technical Skills however well the sector fits.
+- **What transfers honestly:** Linux, Docker, git, Python automation, production ownership and operations (fourteen months running a live service), requirements-gathering on-site with a client team, and the industrial domain itself.
+- **Career Alignment:** treat this as a legitimate Australian foothold rather than a detour. It is a smaller employer, likely no graduate-program bureaucracy, and the visa gate that closes most Australian graduate programs to him is far less common at this size. Do not down-score it for not being an ML role.
+
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
 

@@ -138,6 +138,31 @@ site:linkedin.com/jobs "backend engineer" remote Australia
 site:linkedin.com/jobs "data engineer" OR "test automation" Australia
 ```
 
+### Priority 0 (branch `explore/new-direction`, set 2026-08-11): In-house IT at mid-sized energy and industrial companies
+
+**On this branch, run these FIRST.** The target is a 50+ person energy, utilities, mining, manufacturing or industrial-services company that needs someone to own IT internally: building systems, integrating tools, designing permissions, automating manual work, adding AI where it helps. See CLAUDE.md "Branch direction" and the redrawn deal-breaker boundary before excluding anything support-flavoured.
+
+**The titles matter more than the keywords here.** These roles are almost never advertised as "machine learning engineer" or "software engineer", which is why the Priority 1-5 queries have never surfaced them. Search by title:
+
+```
+site:seek.com.au "IT Coordinator" mining OR energy OR manufacturing NSW
+site:seek.com.au "IT Manager" OR "IT Officer" 50 employees NSW Wollongong OR Sydney
+site:seek.com.au "Systems Administrator" manufacturing OR industrial OR energy NSW
+site:seek.com.au "Applications Engineer" OR "Business Systems Analyst" industrial NSW
+site:seek.com.au "Solutions Engineer" OR "Technical Solutions" energy OR utilities Sydney
+site:seek.com.au "IT Support Engineer" automation OR scripting OR integration Sydney
+site:seek.com.au "digital transformation" OR "business improvement" engineer manufacturing NSW
+site:seek.com.au "AI Engineer" OR "automation engineer" mining OR energy OR utilities NSW
+site:linkedin.com/jobs "IT Coordinator" OR "Systems Administrator" energy OR mining "New South Wales"
+site:linkedin.com/jobs "internal IT" OR "sole IT" OR "first IT hire" Australia
+site:linkedin.com/jobs "identity and access" OR "access management" graduate OR junior Sydney
+site:au.indeed.com "IT Coordinator" OR "IT Officer" manufacturing OR energy NSW
+```
+
+**Employer-led search is more productive than title-led search on this branch.** Mid-sized industrial firms post infrequently and often only on their own site. Worth sweeping directly: Illawarra and Southern Highlands manufacturers, Port Kembla industrial tenants, NSW energy and water utilities and their contractors, mining services firms with Wollongong or Sydney offices.
+
+**Screening rule specific to this branch.** Read the duty list before judging. A posting is in scope if it contains building or deciding (integrations, automation, permissions design, tool selection, project delivery) and out of scope if it is purely queue-driven triage. Quote the duties when it is ambiguous rather than dropping it silently.
+
 ### Priority 6: Local / University-adjacent (Wollongong)
 
 ```

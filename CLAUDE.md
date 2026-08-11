@@ -130,15 +130,44 @@ Thin, and knowingly so. No formal assessment, no reference letters, no LinkedIn 
 - Machine learning / computer vision roles: any Australian employer with production vision or document-extraction work — **his strongest, most competitive match; lead here**
 - **General software / IT engineering** (scope broadened 2026-07-19): open to any genuine computer/IT technical role — software/backend/full-stack development, data engineering, cloud/DevOps, test automation — and willing to learn a new stack. ML/CV is preferred but not required.
 - Healthcare and medtech: the closest match to the Ping An OCR record
-- Industrial, manufacturing and mining tech: the gear-defect work plus his mechanical background make this a rare combination in Australia
+- Industrial, manufacturing and mining tech: the gear-defect work plus his mechanical background make this a rare combination in Australia. **On `explore/new-direction` this moves from a listed sector to the primary target — see below.**
 - Graduate programs (Dec 2026 / 2027 starts): recruiting now on long lead times
 
 Sector is the *what*; **Target role shapes** above is the *when and how much* — a sector match with the wrong role shape is still out of scope.
 
+### Branch direction: in-house IT at mid-sized energy and industrial companies (set 2026-08-11)
+
+**This branch (`explore/new-direction`) pursues a deliberately different target from the main search.** It is additive, not a replacement: nothing above is retired, and the applications already submitted on the main line stand.
+
+**The shape of the target.** An energy, utilities, mining, manufacturing or industrial-services company that has grown to roughly 50+ people and now needs someone to own IT internally. At that size the IT function is one person or a very small team, and that person builds rather than fields tickets: standing up systems, choosing and integrating tools, designing access and permissions, automating manual processes, and adding AI where it genuinely helps. Zhijia's words: *"这个支持不一定是要做算法,而是运维、权限管理、产品、解决方案、AI Engineer"*.
+
+**Why this fits him better than it looks on paper.** Every other search direction treats the three years at Nanjing Kangni as pre-pivot ballast. Here it is a primary asset. A mid-sized industrial company hiring its first real IT person is choosing between candidates who understand computing and candidates who understand the business; he is one of the few who has actually worked on a factory floor **and** shipped production software. The gear-defect project at DeepBlue is the proof that he can put the two together. **Weight the mechanical engineering degree and the Kangni role UP on this branch**, and do not bury them at the bottom of the CV as the main-line rules instruct.
+
+**Function scope on this branch (all in play, no ranking implied):**
+- **Operations / infrastructure (运维)** — running systems, monitoring, backups, endpoints, networks
+- **Identity and access management (权限管理)** — accounts, roles, permissions, SSO, joiner-mover-leaver processes
+- **Solutions engineering (解决方案)** — scoping a business problem and delivering the system that answers it
+- **Product / business systems (产品)** — owning an internal platform, gathering requirements, running vendors
+- **AI engineer** — the applied-AI work he already does, as one tool among several rather than the whole job
+
+**Genuine gaps on this branch, larger than on the ML line — never paper over.** He has **no professional experience** in systems administration, networking operations, Active Directory / Entra ID, SSO, RBAC design, endpoint management, ITSM tooling, vendor management or product ownership. `CSIT985 Strategic Network Design` and `CSIT970/975` are coursework. What transfers honestly is Linux, Docker, git, Python automation, production ownership and the industrial domain. Say that plainly; an employer hiring their only IT person will find out in week one.
+
+### Deal-breaker boundary, redrawn for this branch (2026-08-11)
+
+The main-line rule excludes "IT support / help-desk / service-desk" outright. That rule stays for large-employer tiered support, but it **must not** exclude the roles this branch targets. Judge by whether the role contains **building and deciding**, not by its title:
+
+| In scope | Out of scope |
+|----------|--------------|
+| Sole or small-team IT at an SME: standing up systems, integrations, automation, designing the permissions model, selecting tools | Tier-1 service desk at a large employer: ticket queue, password resets, no build or design component |
+| "IT Support Engineer" whose actual tasks include automation, scripting and system design | "IT Support" whose tasks are entirely triage and escalation against someone else's runbook |
+| IT Coordinator / Systems Administrator / Applications Engineer / Business Systems Analyst at a 50-500 person industrial firm | Outsourced MSP help-desk pools, and anything measured primarily on tickets closed |
+
+When a posting is genuinely ambiguous, **surface it with the task list quoted** rather than silently dropping it. On this branch a support-flavoured title is a reason to read the duties, not to exclude.
+
 ### Deal-breakers
 - **Full-time roles starting before Dec 2026** (added 2026-07-30) - out of scope, not a near-miss. See Target role shapes above.
 - Pure data-entry, annotation, or image-labelling work (a live risk - an OCR/labelme background attracts exactly these)
-- IT support / help-desk / service-desk, and non-technical roles (sales, customer success, manual-QA-only). He wants to build/do IT, not support it — but a "Support Engineer" title that is really software engineering is fine (judge the tasks, not the title).
+- IT support / help-desk / service-desk, and non-technical roles (sales, customer success, manual-QA-only). He wants to build/do IT, not support it — but a "Support Engineer" title that is really software engineering is fine (judge the tasks, not the title). **On `explore/new-direction` this is narrowed to tiered help-desk at large employers only — see "Deal-breaker boundary, redrawn for this branch".**
 - On-site roles outside Wollongong/Sydney
 - **Not a deal-breaker (broadened 2026-07-19):** a non-ML IT role, or an IT role needing a stack he must learn. He is open to any genuine computer/IT technical role. Migration-list recognition is his own concern to verify, not a filter we apply.
 
