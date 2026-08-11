@@ -168,6 +168,19 @@ Sector is the *what*; **Target role shapes** above is the *when and how much* �
 - **Embedded** — no C/C++, no microcontrollers, no RTOS, no PCB work. The bridge is real but indirect: a mechanical engineering degree, three years at a manufacturing company, and vision models deployed against a live production line. Score entry-level and expect to be beaten by anyone with genuine firmware experience.
 - **Games / multimedia** — no game engines, no graphics programming, no games experience of any kind. The only honest bridge is image and video processing: OpenCV, detection, segmentation, and the ONNX inference-latency work. That maps to the *multimedia* half far better than the *games* half. Do not claim games capability.
 
+### Entry strategy on this branch: any door in (set 2026-08-11)
+
+**A graduate program is not the goal here.** Zhijia's instruction: *"我可以不需要找 grad,只要有机会进入到这个公司即可,不管是实习生、part time 我都可以。先去接触,然后再想下一步"*. Getting inside the company is the objective; the shape of the first engagement is negotiable and the second step is a later problem.
+
+**This changes the search method, not the filters.** Part-time and placement were already in scope, so nothing about the role-shape gate moves. What changes is that **job boards are the wrong instrument for this branch**. The 2026-08-11 scrape confirmed it: energy and industrial employers do not run graduate programs, and they almost never advertise interns or part-time developers. Their software roles appear as immediate-start permanent hires or not at all.
+
+**Therefore, on this branch, prioritise in this order:**
+1. **Direct approach to named employers.** Build and work a target list of Illawarra and Sydney industrial, energy and manufacturing firms. Contact them whether or not a role is advertised. A company with 50-200 staff and no IT hire yet cannot advertise a job it has not yet realised it needs.
+2. **University-brokered industry placement.** UOW sits inside the Illawarra industrial base; any UOW industry-placement or capstone-partner scheme is a warm introduction rather than a cold one, and is worth checking directly with the faculty.
+3. **Job-board postings** — still run, but expect them to be the minority of what works here.
+
+**What "any door" does and does not mean.** Unpaid work is a last resort, not a default: he is an international student on a fee-paying degree with no Australian income history, so genuine paid work outranks unpaid exposure. The function filter still applies at full strength - an unpaid support-desk placement is worse than nothing, because it neither pays nor codes as development work.
+
 **Genuine gaps to state plainly, never paper over:** no professional cloud, no MLOps, no distributed systems, no embedded or firmware, no games development, and no production-scale SQL or data warehousing. What transfers honestly is Python, PyTorch, OpenCV, Django, Docker, git, Linux, production ownership of a live service for fourteen months, requirements-gathering on-site with a client team, and the industrial domain itself.
 
 ### Deal-breakers
