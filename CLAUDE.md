@@ -139,35 +139,41 @@ Sector is the *what*; **Target role shapes** above is the *when and how much* �
 
 **This branch (`explore/new-direction`) pursues a deliberately different target from the main search.** It is additive, not a replacement: nothing above is retired, and the applications already submitted on the main line stand.
 
-**The shape of the target.** An energy, utilities, mining, manufacturing or industrial-services company that has grown to roughly 50+ people and now needs someone to own IT internally. At that size the IT function is one person or a very small team, and that person builds rather than fields tickets: standing up systems, choosing and integrating tools, designing access and permissions, automating manual processes, and adding AI where it genuinely helps. Zhijia's words: *"这个支持不一定是要做算法,而是运维、权限管理、产品、解决方案、AI Engineer"*.
+**The shape of the target.** An energy, utilities, mining, manufacturing or industrial-services company that has grown to roughly 50+ people and now needs software built and owned in-house: applications, integrations, process and control software, technical design, and applied AI where it earns its place. **Read this together with the hard function filter below** — the sector is industrial, but the role has to be a development role, not the IT-operations role.
 
 **Why this fits him better than it looks on paper.** Every other search direction treats the three years at Nanjing Kangni as pre-pivot ballast. Here it is a primary asset. A mid-sized industrial company hiring its first real IT person is choosing between candidates who understand computing and candidates who understand the business; he is one of the few who has actually worked on a factory floor **and** shipped production software. The gear-defect project at DeepBlue is the proof that he can put the two together. **Weight the mechanical engineering degree and the Kangni role UP on this branch**, and do not bury them at the bottom of the CV as the main-line rules instruct.
 
-**Function scope on this branch (all in play, no ranking implied):**
-- **Operations / infrastructure (运维)** — running systems, monitoring, backups, endpoints, networks
-- **Identity and access management (权限管理)** — accounts, roles, permissions, SSO, joiner-mover-leaver processes
-- **Solutions engineering (解决方案)** — scoping a business problem and delivering the system that answers it
-- **Product / business systems (产品)** — owning an internal platform, gathering requirements, running vendors
-- **AI engineer** — the applied-AI work he already does, as one tool among several rather than the whole job
+### Function filter on this branch — HARD, and it overrides sector fit (set 2026-08-11)
 
-**Genuine gaps on this branch, larger than on the ML line — never paper over.** He has **no professional experience** in systems administration, networking operations, Active Directory / Entra ID, SSO, RBAC design, endpoint management, ITSM tooling, vendor management or product ownership. `CSIT985 Strategic Network Design` and `CSIT970/975` are coursework. What transfers honestly is Linux, Docker, git, Python automation, production ownership and the industrial domain. Say that plainly; an employer hiring their only IT person will find out in week one.
+**Corrected 2026-08-11 after an initial misreading.** An earlier draft of this section put operations (运维) and identity/access management (权限管理) in scope. **That was wrong and is retired.** Zhijia's instruction: the role must involve **software development**, and must not be a support-shaped occupation.
 
-### Deal-breaker boundary, redrawn for this branch (2026-08-11)
+**The role MUST contain at least one of these, as real content rather than a line in a wishlist:**
+- **Software development** — writing and shipping application code
+- **Analysing requirements** — turning a business need into a specification
+- **Interpreting specifications and technical design** — designing the thing, not operating someone else's
+- **Embedded design**
+- **Game or multimedia development**
 
-The main-line rule excludes "IT support / help-desk / service-desk" outright. That rule stays for large-employer tiered support, but it **must not** exclude the roles this branch targets. Judge by whether the role contains **building and deciding**, not by its title:
+**The role must NOT be any of these, regardless of how well the sector or the employer fits:**
+- Support Engineer
+- Hardware Technician
+- Customer Support Officer
+- **Computer Network and Systems Engineer**, and support-shaped systems/network roles generally
 
-| In scope | Out of scope |
-|----------|--------------|
-| Sole or small-team IT at an SME: standing up systems, integrations, automation, designing the permissions model, selecting tools | Tier-1 service desk at a large employer: ticket queue, password resets, no build or design component |
-| "IT Support Engineer" whose actual tasks include automation, scripting and system design | "IT Support" whose tasks are entirely triage and escalation against someone else's runbook |
-| IT Coordinator / Systems Administrator / Applications Engineer / Business Systems Analyst at a 50-500 person industrial firm | Outsourced MSP help-desk pools, and anything measured primarily on tickets closed |
+**These terms are ANZSCO occupation language, not casual description.** The excluded list maps to occupations like ICT Support Engineer, Computer Network and Systems Engineer and Hardware Technician; the required list maps to the Software and Applications Programmers family, including the games and multimedia stream. The presumption is that the occupation a role would be *coded* as matters to him, so **a role that would be coded as support or networking is out even when the day-to-day sounds interesting**. This narrows an earlier rule: CLAUDE.md previously said migration-list recognition was "his own concern to verify, not a filter we apply" — on this branch it **is** a filter. Confirm with him before extending that to the main line.
 
-When a posting is genuinely ambiguous, **surface it with the task list quoted** rather than silently dropping it. On this branch a support-flavoured title is a reason to read the duties, not to exclude.
+**Consequence for the sector target.** The energy/industrial direction stands, but the role inside those companies must be a **development** role, not the IT-operations role. A 50-person manufacturer's sole IT hire who spends the week on endpoints, accounts and networks is out, however good the industrial fit. What is in: in-house application development, industrial or process software, automation and integration work that is genuinely code, embedded and control software, technical/solution design, and applied-AI engineering.
+
+**Honest read on the two newest function areas.** Embedded and games/multimedia are the weakest of the five against his actual record and should be scored accordingly:
+- **Embedded** — no C/C++, no microcontrollers, no RTOS, no PCB work. The bridge is real but indirect: a mechanical engineering degree, three years at a manufacturing company, and vision models deployed against a live production line. Score entry-level and expect to be beaten by anyone with genuine firmware experience.
+- **Games / multimedia** — no game engines, no graphics programming, no games experience of any kind. The only honest bridge is image and video processing: OpenCV, detection, segmentation, and the ONNX inference-latency work. That maps to the *multimedia* half far better than the *games* half. Do not claim games capability.
+
+**Genuine gaps to state plainly, never paper over:** no professional cloud, no MLOps, no distributed systems, no embedded or firmware, no games development, and no production-scale SQL or data warehousing. What transfers honestly is Python, PyTorch, OpenCV, Django, Docker, git, Linux, production ownership of a live service for fourteen months, requirements-gathering on-site with a client team, and the industrial domain itself.
 
 ### Deal-breakers
 - **Full-time roles starting before Dec 2026** (added 2026-07-30) - out of scope, not a near-miss. See Target role shapes above.
 - Pure data-entry, annotation, or image-labelling work (a live risk - an OCR/labelme background attracts exactly these)
-- IT support / help-desk / service-desk, and non-technical roles (sales, customer success, manual-QA-only). He wants to build/do IT, not support it — but a "Support Engineer" title that is really software engineering is fine (judge the tasks, not the title). **On `explore/new-direction` this is narrowed to tiered help-desk at large employers only — see "Deal-breaker boundary, redrawn for this branch".**
+- IT support / help-desk / service-desk, and non-technical roles (sales, customer success, manual-QA-only). He wants to build/do IT, not support it — but a "Support Engineer" title that is really software engineering is fine (judge the tasks, not the title). **On `explore/new-direction` this is TIGHTENED, not loosened: Support Engineer, Hardware Technician, Customer Support Officer and Computer Network and Systems Engineer are all excluded outright, and the role must contain genuine software development — see the hard function filter below.**
 - On-site roles outside Wollongong/Sydney
 - **Not a deal-breaker (broadened 2026-07-19):** a non-ML IT role, or an IT role needing a stack he must learn. He is open to any genuine computer/IT technical role. Migration-list recognition is his own concern to verify, not a filter we apply.
 

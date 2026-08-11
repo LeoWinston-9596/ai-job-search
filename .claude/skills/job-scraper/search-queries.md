@@ -142,26 +142,40 @@ site:linkedin.com/jobs "data engineer" OR "test automation" Australia
 
 **On this branch, run these FIRST.** The target is a 50+ person energy, utilities, mining, manufacturing or industrial-services company that needs someone to own IT internally: building systems, integrating tools, designing permissions, automating manual work, adding AI where it helps. See CLAUDE.md "Branch direction" and the redrawn deal-breaker boundary before excluding anything support-flavoured.
 
-**The titles matter more than the keywords here.** These roles are almost never advertised as "machine learning engineer" or "software engineer", which is why the Priority 1-5 queries have never surfaced them. Search by title:
+**Corrected 2026-08-11.** An earlier version of this section searched for IT Coordinator, Systems Administrator, IT Officer and identity/access titles. **Those are now excluded occupations — do not search them.** The sector is industrial; the role must be software development.
+
+**Search by development title inside industrial employers:**
 
 ```
-site:seek.com.au "IT Coordinator" mining OR energy OR manufacturing NSW
-site:seek.com.au "IT Manager" OR "IT Officer" 50 employees NSW Wollongong OR Sydney
-site:seek.com.au "Systems Administrator" manufacturing OR industrial OR energy NSW
-site:seek.com.au "Applications Engineer" OR "Business Systems Analyst" industrial NSW
-site:seek.com.au "Solutions Engineer" OR "Technical Solutions" energy OR utilities Sydney
-site:seek.com.au "IT Support Engineer" automation OR scripting OR integration Sydney
-site:seek.com.au "digital transformation" OR "business improvement" engineer manufacturing NSW
-site:seek.com.au "AI Engineer" OR "automation engineer" mining OR energy OR utilities NSW
-site:linkedin.com/jobs "IT Coordinator" OR "Systems Administrator" energy OR mining "New South Wales"
-site:linkedin.com/jobs "internal IT" OR "sole IT" OR "first IT hire" Australia
-site:linkedin.com/jobs "identity and access" OR "access management" graduate OR junior Sydney
-site:au.indeed.com "IT Coordinator" OR "IT Officer" manufacturing OR energy NSW
+site:seek.com.au "software engineer" OR "software developer" mining OR energy OR utilities NSW
+site:seek.com.au "applications developer" OR "systems analyst" manufacturing OR industrial NSW
+site:seek.com.au "embedded software" OR "firmware engineer" NSW Sydney OR Wollongong
+site:seek.com.au "control systems" software OR SCADA developer NSW
+site:seek.com.au "automation engineer" python OR software energy OR manufacturing NSW
+site:seek.com.au "AI engineer" OR "machine learning" mining OR energy OR utilities NSW
+site:seek.com.au "solution designer" OR "technical designer" software energy OR industrial Sydney
+site:linkedin.com/jobs "software engineer" energy OR mining OR manufacturing "New South Wales"
+site:linkedin.com/jobs "embedded software engineer" graduate OR junior Sydney OR Wollongong
+site:linkedin.com/jobs "developer" industrial OR process OR plant software Australia
+site:au.indeed.com "software developer" manufacturing OR energy OR utilities NSW
 ```
 
-**Employer-led search is more productive than title-led search on this branch.** Mid-sized industrial firms post infrequently and often only on their own site. Worth sweeping directly: Illawarra and Southern Highlands manufacturers, Port Kembla industrial tenants, NSW energy and water utilities and their contractors, mining services firms with Wollongong or Sydney offices.
+**Games and multimedia (weakest of the five function areas — search, but score honestly):**
 
-**Screening rule specific to this branch.** Read the duty list before judging. A posting is in scope if it contains building or deciding (integrations, automation, permissions design, tool selection, project delivery) and out of scope if it is purely queue-driven triage. Quote the duties when it is ambiguous rather than dropping it silently.
+```
+site:seek.com.au "game developer" OR "gameplay programmer" graduate OR junior Sydney
+site:seek.com.au "multimedia developer" OR "graphics programmer" Sydney
+site:linkedin.com/jobs "computer vision" OR "image processing" engineer Sydney OR "Remote Australia"
+```
+
+**Employer-led search is more productive than title-led search on this branch.** Mid-sized industrial firms post infrequently and often only on their own site. Worth sweeping directly: Illawarra and Southern Highlands manufacturers, Port Kembla industrial tenants, NSW energy and water utilities and their contractors, mining-services and industrial-automation firms with Wollongong or Sydney offices, and SCADA/control-system integrators.
+
+**Screening rule specific to this branch — read the duty list, then apply in this order:**
+1. **Excluded occupation?** Support Engineer, Hardware Technician, Customer Support Officer, Computer Network and Systems Engineer, or a support-shaped systems/network role. If yes, drop it regardless of sector fit or how interesting the duties sound.
+2. **Does it contain real software development?** Writing and shipping code, analysing requirements, interpreting specifications, technical design, embedded design, or game/multimedia development. If none of those is genuine content, drop it.
+3. Only then score sector, seniority and the rest.
+
+A posting that is 70% endpoint and network administration with 30% "some scripting" fails step 2. Say so explicitly rather than surfacing it as a near-miss.
 
 ### Priority 6: Local / University-adjacent (Wollongong)
 
