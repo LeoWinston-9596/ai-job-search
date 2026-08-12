@@ -208,6 +208,21 @@ General ML engineer within 3-5 years, broadening beyond computer vision — with
 - `.agents/skills/` - Job search CLI tools
 - `documents/` - Source career documents (`/setup` Path A reads these)
 
+## Declare which search line you are on — every time (set 2026-08-12)
+
+Two search lines now run in parallel on different git branches, with materially different rules. **The user cannot tell which one is active from the output unless it is stated**, and getting this wrong wastes his time on roles his current line excludes.
+
+| Branch | Line | Rule summary |
+|--------|------|--------------|
+| `setup/populate-profile-and-star` | **主线 / main** | IT & ML. Part-time, placement, full-time starting Dec 2026 or later, graduate programs. Immediate-start full-time excluded. IT support excluded outright. |
+| `explore/new-direction` | **新方向 / new direction** | Energy & industrial sector, software-development function. Immediate-start roles **included** with availability disclosed. Mechanical background weighted up. Support, hardware-technician, customer-support and network/systems-engineer occupations excluded; the role must contain real software development. |
+
+**Rules therefore:**
+1. **Check `git branch --show-current` at the start of any `/scrape`, `/rank` or `/apply` run**, and state the line in the first line of the response. Do not infer it from the conversation.
+2. **Label every batch written to `applications_ready.txt` with `[主线]` or `[新方向]`.**
+3. **Know the asymmetry and do not be caught by it.** `CLAUDE.md` and `search-queries.md` are git-managed and switch with the branch. `applications_ready.txt`, `seen_jobs.json` and `job_search_tracker.csv` are gitignored, so they are **shared across both lines and do not switch**. A record written on one line is visible on the other; the labels above are the only thing keeping them apart.
+4. If a role would be excluded on the current line but accepted on the other, say so rather than dropping it silently.
+
 ## Workflow for New Job Applications
 1. User provides a job posting (URL or text)
 2. **Check work rights first** (see table above) - it is a pass/fail gate, not a scoring dimension
