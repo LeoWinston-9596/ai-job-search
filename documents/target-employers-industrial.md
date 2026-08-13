@@ -40,6 +40,8 @@ These appeared in the 2026-08-11 scrape and are real, dated postings. They prove
 | **Ampol** | Advertised SCADA Engineer, Energy Solutions, Alexandria | Energy operator with in-house control-systems staff. That role is ops-shaped, but the company employs the function |
 | **Dematic** | Advertised Graduate Software Engineer and Control Systems Support Engineer, Belrose | Warehouse automation. Already runs a graduate software intake |
 | **AEMO** | Advertised Engineer, Power Systems Software, Sydney | Energy market operator building Python analysis tools in-house. Verified elsewhere as having no citizen/PR gate |
+| **Honeywell** | Advertised Advanced Software Engineer, North Ryde, 2026-08-12 | **Runs an Industrial Automation R&D Centre in Sydney**, working on its flagship Industrial Automation System with AI for Oil & Gas, LNG and Mining/Minerals/Metals. That is this branch's target sector and function in one place. The advertised role wants a subject-matter expert in process control, so it is out of reach now — but this is the single best employer found so far to watch for a graduate or junior R&D opening, and a strong speculative-approach target |
+| **Corin Group** | Advertised Software Engineer (Full Stack), Pymble, 2026-08-12 | Medical-device (orthopaedics) manufacturer building surgical planning software and a robotic platform. Wants 4+ years of web development now; watch for junior openings |
 
 ---
 
