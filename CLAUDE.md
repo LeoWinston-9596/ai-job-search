@@ -75,7 +75,9 @@ Only these four shapes are in scope. Anything else is out, however good the fit:
 
 - **Python Engineer (OCR / Computer Vision)** (Sep 2023 - Dec 2024) - **Farben Information Technology** (Nanjing, China)
   - Placed on-site with the project team at **Ping An Technology (Ping An Group)**
-  - Built and maintained an OCR document-parsing pipeline extracting structured data from medical examination and lab-test reports, using Python, PaddleOCR and PyTorch
+  - **SCOPE CORRECTION, confirmed 2026-08-18 by Zhijia — read this before writing any Ping An bullet.** This was a **team-built system, not his**. He was one contributor among several. Documents written before this date said "I built / designed, built, deployed and maintained the service" and "took it from prototype to production" — **all of that is overclaiming and must never be repeated.** The system ran on **Ping An's own production servers**, so "self-hosted" was accurate; it was a genuine production-grade product, not a prototype.
+  - **What is his to claim:** contributed to the OCR document-parsing pipeline as part of the project team, using Python, PaddleOCR and PyTorch; **developed the text column-splitting extraction and recognition module**; refined recognition logic and accuracy, improving throughput and data quality. Fourteen months on-site with the team.
+  - **What belongs to the system, not to him:** delivery to 2,000+ institutions and the 98%+ accuracy and recall figures. State these as the system's results that he contributed to — the same discipline already applied to DeepBlue's MIoU 0.94. Never write "I held it to 98%" or "I owned its operation".
   - Delivered to 2,000+ health-screening institutions, replacing manual data entry
   - **98%+ on both accuracy and recall across 99% of processed reports**
 
@@ -173,7 +175,7 @@ Established during `/setup`. These are accuracy and positioning constraints, not
 - **Omit age.** The source CV listed 30. Normal in China, a liability in Australia.
 - **Omit GitHub** (https://github.com/LeoWinston-9596) until it holds something worth showing. It is currently forks and undescribed course repos; a hiring manager who clicks finds nothing that supports the CV. Revisit once `tax-helper` is pinned and a vision project is up.
 - **Use PTE 71, never CET-6.**
-- **Lead with the Ping An OCR system.** Scale, a recognisable client, a hard reliability number. It is the best material in the profile and the source CV buried it.
+- **Lead with the Ping An OCR system, but scope the claim correctly (revised 2026-08-18).** Scale, a recognisable client and a hard reliability number make it the best material in the profile, and the source CV buried it. **But it was a team system and he was one contributor.** Lead with the work he did on it — the text column-splitting extraction and recognition module, recognition-logic refinement, fourteen months embedded on-site — and present the 2,000+ institutions and 98%+ figures as the system's results he contributed to. "I worked on the pipeline that..." is true; "I built the service that..." is not. Overclaiming here is the single easiest way to lose him an interview, because a technical interviewer will probe exactly this.
 - **Surface the Ping An association wherever truthful.** Farben, DeepBlue and Kangni have no brand equity in Australia. Ping An Group is the only internationally recognisable anchor.
 - **Keep Hongtu scoped to his contributions.** Two months on an in-flight project. Never imply end-to-end ownership of the 96%/93% results.
 - **Do not claim MLOps or NLP/LLM *engineering* experience.** He has not built, fine-tuned or served an LLM-based product; SAM/general LLM-app awareness is not experience. This does not cover AI *tooling* use — see the next rule. **Cloud was removed from this prohibition on 2026-08-18: he has used AWS and Azure, and writing that he has no cloud experience is a factual error.** Claim the exposure; do not inflate it into production cloud architecture.
@@ -183,7 +185,9 @@ Established during `/setup`. These are accuracy and positioning constraints, not
 
 **Agent frameworks: LangChain and MCP (confirmed 2026-08-18).** Both appear constantly in AI-engineering postings alongside "agent frameworks", "function calling" and RAG. He has used both — name them. RAG itself remains ongoing self-study, never shipped work.
 
-**Cloud, CI/CD and web languages (confirmed 2026-08-18).** AWS and Azure: used. CI/CD: used. JavaScript and TypeScript: written, beyond CSIT884 coursework. Excel: sufficient for ordinary office and data work, so a posting asking for "Excel or data literacy" is satisfied outright and needs no caveat.
+**Cloud, CI/CD and web languages (confirmed 2026-08-18).** AWS and Azure: used, and the concrete artefact is a **QR-code check-in application he built on cloud infrastructure**. That is a real deployment and should be claimed as one, but it is a personal project rather than enterprise cloud engineering — say "has built and deployed on AWS and Azure", not "has production cloud experience at scale". CI/CD: used. JavaScript and TypeScript: written, beyond CSIT884 coursework. Excel: sufficient for ordinary office and data work, so a posting asking for "Excel or data literacy" is satisfied outright and needs no caveat.
+
+**The Ping An work was on Ping An's own production servers (confirmed 2026-08-18).** "Self-hosted" was correct and can be repeated. Do not describe it as cloud-based.
 
 **Calibration rule on disclosing gaps (set 2026-08-18 after an error).** The accuracy rules above exist to stop overclaiming, not to manufacture weaknesses. Two failures are possible and both are real:
 - **Overclaiming** — asserting experience he does not have. Still forbidden.
