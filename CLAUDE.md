@@ -168,13 +168,23 @@ Sector is the *what*; **Target role shapes** above is the *when and how much* �
 - **Embedded** — no C/C++, no microcontrollers, no RTOS, no PCB work. The bridge is real but indirect: a mechanical engineering degree, three years at a manufacturing company, and vision models deployed against a live production line. Score entry-level and expect to be beaten by anyone with genuine firmware experience.
 - **Games / multimedia** — no game engines, no graphics programming, no games experience of any kind. The only honest bridge is image and video processing: OpenCV, detection, segmentation, and the ONNX inference-latency work. That maps to the *multimedia* half far better than the *games* half. Do not claim games capability.
 
-### Role shape on this branch: immediate-start roles are back in scope (set 2026-08-11)
+### Role shape on this branch: RETIRED the immediate-start exception; hunt part-time actively (set 2026-08-18)
 
-**On `explore/new-direction` only, the immediate-start exclusion is lifted.** Zhijia's instruction: roles that fit the sector and the function but require an immediate start are to be included, not dropped. This suspends, for this branch, the rule adopted 2026-07-30 that excluded full-time roles starting before Dec 2026. The main line is unchanged.
+**The 2026-08-11 exception that let immediate-start full-time roles onto this branch is retired.** Zhijia's instruction: *"在新的方向上,也要找 part time,也就是两个方向都不要 full time"*. Both lines are now aligned on role shape, and the four shapes from 2026-07-30 apply here too:
 
-**The underlying constraint has not gone away, and applications must not pretend otherwise.** He is capped at 48 hours per fortnight until his degree completes in December 2026, and is unrestricted from then under the 485. So for an immediate-start role, every application must state the availability position plainly: currently 48 hours/fortnight, full-time from December 2026, and open to discussing a part-time start or a deferred start. Do not imply immediate full-time availability, and do not bury the timing.
+| Shape | In scope | Note |
+|-------|----------|------|
+| **Part-time** | Yes — **now actively searched, not merely accepted** | Must fit inside 48h/fortnight while session is in progress |
+| **Placement / internship** | Yes | Paid preferred |
+| **Full-time starting Dec 2026 or later** | Yes | Includes deferred starts and multi-year fixed terms |
+| **Graduate programs** | Yes | 2027 intakes |
+| **Full-time with an immediate or pre-Dec-2026 start** | **No — excluded again** | Reverted 2026-08-18 |
 
-This is a deliberate trade: he would rather be in the conversation on a strong role and negotiate the start than be filtered out by his own search. Treat the timing as a disclosed condition, not a disqualification.
+**"No full-time" means no *immediate-start* full-time.** It does not exclude full-time work beginning December 2026 or later, and it does not exclude graduate programs — those are full-time by definition and remain the main line's primary target. Nothing already submitted is invalidated by this change.
+
+**Part-time is now a search term, not a filter.** Previous runs on this branch searched by role title and let part-time surface by accident, which is why it never did. Query part-time explicitly, and treat a part-time or casual industrial software role as a higher-value find than an equivalent full-time one, because he can actually start it.
+
+**Consequence to be honest about.** The 2026-08-11 finding still stands: energy and industrial employers rarely advertise part-time developers, and almost never advertise interns. Requiring part-time therefore narrows this branch's job-board funnel to very little. **The direct-approach route in "Entry strategy" below is now the primary channel on this branch, not a supplement** — a small firm that would never post a part-time developer role will often agree to one when a specific person asks.
 
 ### Entry strategy on this branch: any door in (set 2026-08-11)
 

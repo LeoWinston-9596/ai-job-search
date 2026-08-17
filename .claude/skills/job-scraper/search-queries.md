@@ -144,6 +144,19 @@ site:linkedin.com/jobs "data engineer" OR "test automation" Australia
 
 **Corrected 2026-08-11.** An earlier version of this section searched for IT Coordinator, Systems Administrator, IT Officer and identity/access titles. **Those are now excluded occupations — do not search them.** The sector is industrial; the role must be software development.
 
+**Part-time first (set 2026-08-18).** The immediate-start exception is retired on this branch: full-time roles starting before Dec 2026 are excluded again, and part-time is now actively searched rather than passively accepted. Run these before the title queries below.
+
+```
+site:seek.com.au "part time" OR "part-time" developer OR programmer OR "software engineer" Sydney OR Wollongong
+site:seek.com.au "part time" python OR automation manufacturing OR energy OR industrial NSW
+site:seek.com.au casual OR "flexible hours" software developer NSW
+site:linkedin.com/jobs "part-time" software engineer OR developer "New South Wales"
+site:linkedin.com/jobs "part time" python OR automation OR "data" Sydney OR Wollongong
+site:au.indeed.com "part time" software developer OR programmer NSW
+```
+
+Two things to watch when screening these. Most "part time" hits on a developer query are unrelated retail or admin roles that merely contain the phrase — discard fast. And a part-time or casual industrial software role is **worth more** than an equivalent full-time one here, because he can start it now rather than negotiating a deferral.
+
 **Search by development title inside industrial employers:**
 
 ```
