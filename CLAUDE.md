@@ -233,6 +233,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 
 ### Consistency
 - [ ] CV follows the standard 2-page moderncv/banking format
+- [ ] **No References section** (set 2026-08-24 by Zhijia — applies to every CV from now on). "References available upon request" is assumed by Australian employers and wastes a section heading. Do not add it back; if a posting explicitly demands referees, supply them in the application form rather than on the CV
 - [ ] Cover letter uses cover.cls template and established structure
 - [ ] Tone is consistent across CV and cover letter
 - [ ] No contradictions between CV and cover letter content
@@ -248,7 +249,13 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 Both documents MUST be compiled and visually inspected via the Read tool on the PDF output. "Looks fine in the .tex" is not acceptable - LaTeX page-break decisions are unpredictable. Iterate until these all pass:
 - [ ] CV compiled with **lualatex** (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors). Cover letter compiled with **xelatex** (cover.cls requires fontspec).
 - [ ] **CV is exactly 2 pages** - not 1, not 3
-- [ ] **No orphaned `\cventry` titles** - a job/education title must never sit at the bottom of a page with its bullets spilling to the next page. Use `\needspace{5\baselineskip}` before each `\cventry` to prevent this, and `\enlargethispage{2-3\baselineskip}` to rescue a trailing section that just barely spills
+- [ ] **No orphaned `\cventry` titles** - a job/education title must never sit at the bottom of a page with its bullets spilling to the next page. Use `\needspace{5\baselineskip}` before each `\cventry` to prevent this
+- [ ] **Page 1 must be full, and no heading may sit alone at the foot of a page** (set 2026-08-24 by Zhijia, after three rounds of fixes on the same two CVs). These two requirements are in tension and both must hold at once. Do **not** resolve it with a large `\needspace` before `\section{Professional Experience}` — a `\needspace{22\baselineskip}` pushes the whole section to page 2 and leaves a third of page 1 blank, which Zhijia rejected explicitly: *"第一页一定不能有空白"*.
+  **The correct layout:** text flows continuously, and the page break falls **inside** the experience section — page 1 ends with the heading plus the first one or two `\cventry` entries complete, page 2 carries the rest. A split section is fine; a stranded heading and a half-empty page are not.
+  **How to get there:** set `\needspace{10\baselineskip}` before `\section{Professional Experience}` (enough to keep the heading with the start of the first entry, small enough never to open a visible gap), keep `\needspace{5\baselineskip}` on each `\cventry`, then **tune the length of the profile statement and competencies** until page 1 fills. Zhijia's instruction on the trade-off: *"职业内容可以稍微少写一点"* — cut prose, never insert vertical padding. Also guard `\needspace{8\baselineskip}` before Education, `\needspace{7\baselineskip}` before Availability, `\needspace{4\baselineskip}` before Languages.
+  **Verify visually, not from the text layer.** `pdftotext` shows where the break landed but not how much of page 1 is empty. Read the rendered page 1 and confirm the last line sits near the bottom margin.
+- [ ] **Fix overflow by cutting words, not by stretching the page.** `\enlargethispage` is a last resort of one or two lines. Used harder it pushes content into the footer — on 2026-08-24 it drove a "References" heading on top of the page number. If a document runs long, the honest fix is to merge overlapping competencies or tighten prose. Overlap between the profile statement and the first competency is the usual culprit
+- [ ] **Compile twice.** The page-count reference in the footer is one pass behind, so a single run can print "1/3" on a two-page CV. Always run the engine twice and confirm the footer matches the real page count
 - [ ] **Cover letter is exactly 1 page** - signature block must fit with the body, never overflow
 - [ ] **Cover letter bullet font matches body font** - `\lettercontent{}` must not wrap `\begin{itemize}...\end{itemize}` (the command's trailing `\\` errors on `\end{itemize}`, and moving itemize outside loses the Raleway font). Standard pattern: close `\lettercontent{}`, then wrap the list in `{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont \begin{itemize}...\end{itemize}\par}`
 
