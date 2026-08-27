@@ -1,5 +1,5 @@
 ---
-framework_version: 1.0.0
+framework_version: 1.2.0
 ---
 
 # Job Evaluation Framework
@@ -26,6 +26,8 @@ How well do the required/preferred skills align with the candidate's capabilitie
 
 **Weak match areas:** NLP and LLMs (awareness of ChatGPT/SAM only, no working experience — do not score these as a match); cloud platforms (AWS/GCP/Azure — absent from every source document); MLOps and CI/CD for models; distributed systems at production scale; research and publication track record (none); SQL and data warehousing (unevidenced)
 
+**General software / IT skills — now in scope (broadened 2026-07-19).** The target is no longer only ML/algorithm work: **any genuine computer/IT technical role counts** (software, backend, full-stack, data engineering, cloud/DevOps, test automation, general development). His Python engineering, Django, Docker, git, Linux and the backend/service fundamentals behind his production systems are real, transferable strengths for these roles — score them as genuine matches, not adjacent guesses. Where a general IT role needs a stack he lacks (a specific cloud, a JS framework, Go/Java, etc.), treat it as a **learnable gap he is willing to close**, not a fundamental mismatch — do not score it like a missing ML core skill.
+
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
 
@@ -50,6 +52,7 @@ Does work history align with what they're looking for?
 - Experience is **narrow as well as short**: essentially one fully-owned production system, plus contributory work on two others. All vision, all extraction/detection shaped. Postings wanting breadth across the ML lifecycle should score well below what the skills list suggests.
 - The **career break** (Dec 2024 → present) is study, not unemployment. No defensive framing needed.
 - **The pivot is an asset, not a liability, in the right posting.** Mechanical engineering plus production defect detection is rare in Australia. In industrial, manufacturing and mining ML, weight it up. Everywhere else, it is three years that do not count.
+- **General software / IT engineering is now in scope (broadened 2026-07-19).** His Farben/Ping An and DeepBlue work was real production **software** engineering in Python, not only model work. For a general developer / backend / data-engineering / cloud role, score experience as **transferable** (adjacent — "would need to make the case"), not "unrelated experience". He is willing to learn a new stack. This does not inflate him to mid-level — the seniority calibration above still holds — but it lifts non-ML IT roles out of the 0–39 floor they used to land in.
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -65,25 +68,58 @@ Does the role and company culture match the behavioral profile?
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
 
-**Location:**
-- Wollongong and Illawarra: PASS
-- Sydney, on-site or hybrid: PASS (accepts the commute)
-- Australia-wide remote: PASS
-- On-site in Melbourne, Brisbane, Perth, Adelaide, Canberra: **FAIL** (will not relocate)
+**Location — the three PASS cases carry equal weight; never rank one above another on geography:**
+- Wollongong and Illawarra: **PASS**
+- Sydney, on-site or hybrid: **PASS** (accepts the commute)
+- **Australia-wide remote: PASS — treated identically to Sydney.** A role advertised as *Remote* / *Work from home* / *Remote (Australia)* passes **even when the employer's office or the posting's stated city is Melbourne, Brisbane, Perth, Adelaide or Canberra.** Judge the **work arrangement**, not the company's HQ city. A remote role at a Melbourne company is a PASS, not a FLAG.
+- On-site or hybrid that **requires physical presence** in Melbourne, Brisbane, Perth, Adelaide, Canberra: **FAIL** (will not relocate). This FAIL applies only when attendance is required — it never applies to a remote role.
 - Frequent international travel: FLAG (discuss with user)
+
+**Geography never touches the weighted score, and remote is scored exactly like Sydney.** Location is Pass/Fail only. A remote role and a Sydney role with identical requirements must receive the **same** Technical, Experience, Behavioral and Career-Alignment scores. In particular, remote work does **not** reduce Career Alignment — Australian ML experience and local references are earned on a remote role just as on-site — and the employer's non-Sydney city must never be read as a negative signal on any weighted dimension.
 
 **Work-rights gate (apply this BEFORE scoring anything else — it is a hard filter):**
 
+**Step 1 — Legal eligibility to hold the role at all. Check this FIRST, before the timing table below.**
+
+This is a separate gate from visa *timing*: timing asks "can they work the required hours yet?", eligibility asks "are they permitted to hold this job in principle?". A candidate can pass timing and still be categorically excluded. Read the posting's eligibility / work rights / "who can apply" section **verbatim** and classify:
+
+| Posting wording | Verdict |
+|-----------------|---------|
+| Names a **citizenship or permanent-residency requirement** ("must be a citizen of X", "permanent resident", "PR required", "full working rights" where the employer defines full as citizen/PR) | **FAIL — hard stop** for any candidate who does not hold that status. Do not score, do not draft. Quote the exact wording back to the user. |
+| Requires a **security clearance** (any level) | **FAIL** in most countries, because clearance is normally gated on citizenship. Verify the specific scheme rather than assuming. |
+| **Explicitly names** the candidate's visa class, or says "international students welcome", "visa holders considered", "we sponsor" | **PASS** — verified acceptance. Record it as a positive; it is a real advantage worth noting in the application. |
+| **Silent** on citizenship or residency | **PROCEED, but mark as unverified.** Check the employer's own careers page or international-applicant page before drafting. |
+
+**Two rules learned the hard way:**
+
+1. **Silence is not permission.** Large graduate programs frequently gate eligibility on their own site rather than in the job ad. Highest-risk categories: professional-services firms (Big 4 and similar), government and defence, banking, telecommunications, and anything touching critical infrastructure.
+2. **A general "we accept international applicants" statement is not role-level permission.** The common pattern is a company-wide welcome followed by a *named list* of the specific programs or service lines it applies to. Confirm the **specific posting or stream** appears on that list. Real case (2026-07-20): a Big-4 Data & Analytics graduate program scored 61 and was fully drafted before the citizenship requirement surfaced; the firm's international-student page did say it accepted non-PR applicants, but only into two named service lines, and Data & Analytics was not one of them.
+
+**Report eligibility failures to the user immediately with the quoted source**, rather than silently dropping the role — they may know something about their own status that the framework does not.
+
+**Step 1b — Year-of-study requirements are a SOFT FLAG, never a hard stop (set 2026-08-01 by Zhijia).**
+
+Many internships and vacation programs ask for "penultimate year" students, or for a semester of study remaining after the placement ends. Zhijia graduates December 2026, so he fails these on a literal reading. **Do not exclude on this basis.** His instruction: *"年级门槛的不要把他剔除,尝试总是没问题的"* — trying costs one set of documents, and these criteria are routinely applied loosely, waived for strong candidates, or paired with a graduate-role conversion the employer would rather fill.
+
+- Score and draft normally. Note the mismatch in the application where it is natural, without apologising for it.
+- Flag it to the user as a known risk alongside the score, so the odds are explicit.
+- This is **distinct from the citizenship/PR gate above**, which remains a hard stop. A posting that fails on citizenship *and* year of study is still excluded — on citizenship.
+- Roles previously dropped on year-of-study alone (Amazon SDE Intern, Visagio, Macquarie) were reinstated under this rule.
+
+**Step 2 — Visa timing:**
+
 | Role shape | Verdict |
 |-----------|---------|
-| Start date Dec 2026 or later (grad programs, deferred starts) | **PASS** — 485 gives full rights. Actively pursue; AU grad programs recruit 6-12 months ahead, so these are open now. |
-| Part-time / internship within 48h per fortnight, starting before Dec 2026 | **PASS** |
-| Full-time ongoing, starting before Dec 2026 | **FAIL** — breaches the 48h/fortnight cap once session resumes 26 Jul 2026 |
-| Casual/contract work confined to a scheduled course break | PASS in principle, but the current break ends 26 Jul 2026, so this window is effectively closed |
+| Graduate program (2027 intakes and later) | **PASS** — highest priority. AU grad programs recruit 6-12 months ahead, so these are open now. |
+| Full-time with a start date Dec 2026 or later (including explicitly deferred starts) | **PASS** — 485 gives full rights. |
+| Part-time within 48h per fortnight | **PASS** |
+| Placement / internship / vacation program / co-op within 48h per fortnight | **PASS** — paid preferred over unpaid "exposure". |
+| **Full-time ongoing with an immediate or pre-Dec-2026 start** | **FAIL — excluded outright.** Breaches the 48h/fortnight cap, and is now out of the candidate's stated scope. |
+| Casual/contract work confined to a scheduled course break | **FAIL** — the current break ended 26 Jul 2026 and this shape is outside the four target shapes. |
 
-Work rights are unrestricted during scheduled course breaks and capped at 48 hours/fortnight during session. The pre-26-Jul-2026 window cannot support an ongoing full-time role, because the cap resumes mid-employment.
+Work rights are unrestricted during scheduled course breaks and capped at 48 hours/fortnight during session (session is **in progress now**). The pre-Dec-2026 window cannot support an ongoing full-time role, because the cap applies mid-employment.
 
-**Do not silently fail a full-time posting on visa grounds.** If it is otherwise a strong fit, flag it: many employers will defer a start date or convert to part-time for a candidate they want. Surface it and let the user decide.
+**Scope narrowed 2026-07-30 at the candidate's direction.** Only four role shapes are in scope: part-time, placement/internship, full-time starting Dec 2026 or later, and graduate programs. The previous instruction — "do not silently fail a full-time posting; flag strong fits because employers often defer" — is **retired**. A full-time posting with a pre-Dec-2026 start is now dropped: do not score it, do not draft for it, do not present it as a near-miss. The only thing to check before dropping is whether the posting states a Dec-2026-or-later start, in which case it passes.
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -95,15 +131,19 @@ Does this role advance career goals and contain tasks that energize?
 | 40-59 | Decent job but doesn't build toward career goals |
 | 0-39 | Dead end or backwards step |
 
+**Scope of acceptable roles (broadened 2026-07-19, at the candidate's direction).** He is open to **any genuine computer/IT technical role**, not only ML/algorithm work — software engineering, backend, full-stack, data engineering, cloud/DevOps, test automation, general development all count, and for a role needing skills he doesn't yet have he is **willing to learn** them. **ML/CV is still weighted slightly higher** (his strongest, most competitive match, and the profile leads with it), but a non-ML IT/software technical role is **no longer down-scored on career alignment for not being ML** — score it on its own merits. Migration-list recognition is the candidate's own concern to verify; it is **not** an active scoring filter.
+
 **Career goals:**
-- **3-5 years: general ML engineer.** Broaden beyond computer vision into ML systems generally (modelling, pipelines, deployment). Score vision-only roles that offer no path outward *lower* on alignment than their technical match implies, since they deepen an already-deep specialism.
-- **Establish an Australian ML engineering career post-485.** Local experience and local references are the scarce resources; a role that supplies either is worth more than its salary suggests.
+- **3-5 years: general ML engineer**, broadening beyond computer vision into ML systems generally (modelling, pipelines, deployment) — *and* a general software/IT engineering track is an equally acceptable, valued path, especially as an Australian foothold. A vision-only role scores well on technical match but is no longer the only shape that counts as "aligned".
+- **Establish an Australian ML/IT engineering career post-485.** Local experience and local references are the scarce resources; a role that supplies either is worth more than its salary suggests — whether or not it is ML.
 - **Convert internship or part-time into full-time** at the Dec 2026 transition.
-- **Close the cloud and MLOps gap**, which is the largest technical barrier between his current profile and mainstream Australian ML roles.
+- **Close the cloud and MLOps gap**, the largest technical barrier to mainstream Australian ML roles — a general software/cloud/DevOps role that builds these is directly valuable, not a detour.
 
 **Deal-breakers (hard):**
-- Pure data-entry or annotation work. A live risk: his OCR background attracts exactly these, and they must be rejected outright.
-- Non-technical or support roles.
+- **Full-time roles starting before Dec 2026** (added 2026-07-30). Handled by the work-rights gate above; repeated here so it is not treated as a scoring penalty that a strong fit can outweigh.
+- **Pure data-entry, data-annotation, or image-labelling work** ("AI training data" roles included). A live risk: his OCR/labelme background attracts exactly these. Reject outright.
+- **IT support / help-desk / service-desk**, and non-technical roles generally (sales, customer success, manual-QA-only). He wants to *build/do* IT, not support it. Caveat: a "Support Engineer" title that is actually production/software engineering is fine — **judge the tasks, not the title.**
+- **Not a deal-breaker (do not reject or down-score):** a non-ML IT role, or an IT role requiring a stack he must learn.
 
 **Motivation filter:** Evaluate not just whether he *can* do the tasks, but whether they will *energize* him.
 - **Tasks that energize** *(inferred — see the evidential warning in `02-behavioral-profile.md`)*: taking messy real-world data to production reliability; systems with real users and a measurable accuracy bar; hands-on model selection and tuning; problems where the data itself is the obstacle

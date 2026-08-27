@@ -8,11 +8,17 @@ This is a **hard filter**, not a ranking signal. See `CLAUDE.md` for the full ta
 
 | Role shape | Verdict |
 |-----------|---------|
-| Start date **Dec 2026 or later** (grad programs, deferred starts) | **PASS** — highest priority, and recruiting now |
-| Part-time / internship within **48h per fortnight**, starting before Dec 2026 | **PASS** |
-| **Full-time ongoing, starting before Dec 2026** | **FAIL** — but surface it anyway if the fit is strong; employers often defer a start date |
+Only four role shapes are in scope (**narrowed 2026-07-30 at the candidate's direction**):
 
-Unrestricted work rights during scheduled course breaks; 48h/fortnight during session. Current break ends 26 Jul 2026.
+| Role shape | Verdict |
+|-----------|---------|
+| **Graduate program** (2027 intakes and later) | **PASS** — highest priority, and recruiting now |
+| **Full-time starting Dec 2026 or later** (including deferred starts) | **PASS** |
+| **Part-time** within **48h per fortnight** | **PASS** |
+| **Placement / internship / vacation program / co-op** within **48h per fortnight** | **PASS** |
+| **Full-time ongoing with an immediate or pre-Dec-2026 start** | **FAIL — drop it.** Do not surface as a near-miss; the old "surface strong fits anyway" rule is retired. |
+
+Unrestricted work rights during scheduled course breaks; 48h/fortnight during session, and **session is in progress now** (the break ended 26 Jul 2026).
 
 ## Installed portal CLIs (primary for `/scrape`)
 
@@ -21,6 +27,10 @@ Unrestricted work rights during scheduled course breaks; 48h/fortnight during se
 The `site:` query templates below are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
 
 **seek.com.au** — the dominant Australian job board — is now covered by the `seek-search` CLI (`.agents/skills/seek-search/`), which `/scrape` picks up automatically. The `site:seek.com.au` queries below remain as a WebSearch fallback for when the CLI is unavailable or for detail pages the CLI cannot fetch (SEEK's robots.txt disallows `/job/` scraping, so use the fallback or a browser to read a full posting).
+
+**gradconnection.com.au** (now **SEEK Grad**) — the main Australian graduate/internship/entry-level board — is covered by the `gradconnection-search` CLI (`.agents/skills/gradconnection-search/`), auto-discovered by `/scrape`. It exposes **no posting date** (grad programs post far ahead), so it **ignores `--jobage`** — filter by `--query` and judge on the closing date. `detail` needs the full posting URL. The `site:gradconnection.com.au` queries below remain a WebSearch fallback.
+
+**prosple.com/au** — **no CLI (not feasible).** Prosple sits behind a Cloudflare JavaScript challenge: every URL returns an HTTP 202 JS-gate page to any plain HTTP client (including `bun`'s `fetch`), which a zero-dependency CLI cannot pass. Use the `site:au.prosple.com` WebSearch fallback queries only.
 
 ## Search Sites
 
@@ -36,6 +46,17 @@ Secondary (company career pages via Google):
 ## Query Categories
 
 Combine with location terms: `Wollongong`, `Sydney`, `NSW`, `Remote Australia`.
+
+**Role-shape modifiers (apply to every category — narrowed 2026-07-30).** The topic queries below find the right *kind* of work; these terms find the right *shape*. Add at least one to each topic query, or run the topic query and then filter results by shape:
+
+```
+part-time OR "part time" OR casual
+placement OR "industry placement" OR internship OR intern OR "vacation program" OR "vacationer" OR co-op
+"graduate program" OR "graduate engineer" OR 2027 OR "2027 intake"
+"start date" 2027 OR "commencing 2027" OR "deferred start"
+```
+
+A topic query run without a shape modifier will return mostly immediate-start full-time roles, all of which are now out of scope — do not spend result budget on them.
 
 ### Priority 1: Machine Learning / Computer Vision (core direction)
 
@@ -77,21 +98,44 @@ This category is under-served and worth more attention than its volume suggests.
 ```
 site:gradconnection.com.au "machine learning" OR "data science" 2027
 site:gradconnection.com.au software engineer graduate program 2027 Sydney
-site:prosple.com/au graduate program engineering 2027 Sydney
+site:au.prosple.com graduate program engineering OR software OR "data" 2027 Sydney
+site:au.prosple.com "machine learning" OR "software engineer" internship OR graduate
 site:seek.com.au "graduate program" "machine learning" OR "data" 2027
 site:linkedin.com/jobs "graduate software engineer" Sydney 2027
 ```
 
 Australian grad programs recruit **6-12 months ahead**, so 2027 intakes are opening now. These sidestep the visa cap entirely because the start date lands after the 485 begins. Do not deprioritise these because the start date feels distant.
 
-### Priority 5: Broader Python / Data (wider net, part-time viable)
+### Priority 4b: Placements, Internships & Part-time (in-scope now, during session)
 
 ```
-site:seek.com.au python developer part-time Sydney OR Wollongong
-site:seek.com.au "data engineer" OR "data scientist" Wollongong
-site:linkedin.com/jobs python engineer remote Australia part-time
-site:seek.com.au "python" "machine learning" contract Australia
-site:seek.com.au "AI engineer" Sydney
+site:gradconnection.com.au internship OR "vacation program" software OR "data" OR "machine learning" Sydney
+site:au.prosple.com internship OR "vacationer program" engineering OR software OR data Sydney
+site:seek.com.au "part time" python OR "software engineer" OR "data" Sydney OR Wollongong OR "Remote Australia"
+site:seek.com.au internship OR "industry placement" software OR "machine learning" OR data Sydney
+site:linkedin.com/jobs "part-time" software engineer OR "data" Sydney OR "Remote Australia"
+site:linkedin.com/jobs internship OR intern "machine learning" OR "software engineer" "New South Wales"
+site:au.indeed.com "part time" OR internship python OR "software developer" Sydney OR Wollongong
+uow.edu.au industry placement OR internship computer science
+```
+
+These are the only shapes that can start *now* under the 48h/fortnight cap, so they carry the whole near-term pipeline — treat them as equal in priority to the graduate programs above, not as a consolation category. Screen unpaid "exposure" placements down but not out; genuine paid work ranks above them.
+
+### Priority 5: General Software & IT Engineering (broadened scope — any genuine IT technical role)
+
+Scope broadened 2026-07-19: he is open to **any computer/IT technical role**, not only ML — software/backend/full-stack development, data engineering, cloud/DevOps, test automation — and is willing to learn a new stack. ML/CV stays Priority 1 (his strongest, most competitive match), but these are now **first-class targets**, not just a "wider net". **Exclude IT support / help-desk and data-annotation roles only** (see Exclusion Filter).
+
+```
+site:seek.com.au "software engineer" Python Sydney OR Wollongong
+site:seek.com.au "backend developer" OR "back end engineer" Python Sydney
+site:seek.com.au "full stack developer" Sydney OR "Remote Australia"
+site:seek.com.au "data engineer" Sydney OR Wollongong OR "Remote Australia"
+site:seek.com.au "python developer" Sydney OR Wollongong OR "Remote Australia"
+site:seek.com.au "graduate software engineer" OR "junior software engineer" Sydney
+site:seek.com.au "DevOps engineer" OR "cloud engineer" graduate OR junior Sydney
+site:linkedin.com/jobs "software engineer" Python "New South Wales"
+site:linkedin.com/jobs "backend engineer" remote Australia
+site:linkedin.com/jobs "data engineer" OR "test automation" Australia
 ```
 
 ### Priority 6: Local / University-adjacent (Wollongong)
@@ -108,19 +152,23 @@ Small volume, but no commute and a UOW connection already exists. Research-assis
 
 - **Wollongong / Illawarra** — ideal, no commute
 - **Sydney** — acceptable, on-site or hybrid (~1.5h by train from Wollongong; verify he is willing to do this daily for any 5-day on-site role)
-- **Remote (Australia-wide)** — acceptable
+- **Remote (Australia-wide)** — acceptable, and **ranked identically to Sydney** (equal PASS). A role advertised as *Remote* / *Work from home* passes even when the employer is based in Melbourne, Brisbane, Perth, Adelaide or Canberra — **judge the work arrangement, not the company's HQ city.** Do not FLAG or down-rank a remote role because the company sits in a non-relocatable city.
 - **Sydney South / Sutherland Shire / Campbelltown** — good middle ground, meaningfully shorter commute than the CBD
-- **Melbourne, Brisbane, Perth, Adelaide, Canberra (on-site)** — **FAIL**, will not relocate
+- **Melbourne, Brisbane, Perth, Adelaide, Canberra — on-site or hybrid requiring attendance** — **FAIL**, will not relocate. This applies only when physical presence is required; it never applies to a remote role at a company in those cities.
 - **Offshore / overseas on-site** — FAIL
 
 ## Exclusion Filter
 
 Reject outright (stated deal-breakers):
+- **Full-time roles with an immediate or pre-Dec-2026 start** (added 2026-07-30). Out of scope regardless of fit — drop them rather than reporting them as near-misses. Check for a stated Dec-2026-or-later or deferred start before dropping; that shape is in scope.
 - Data entry, data annotation, image labelling, "AI training data" roles. **Screen for these actively** — an OCR and labelme background attracts them, and they are often dressed up with ML-adjacent language.
-- Non-technical roles: support, QA-only, sales engineering, customer success
+- **IT support / help-desk / service-desk**, and non-technical roles: sales, customer success, manual-QA-only. He wants to build/do IT, not support it. (A "Support Engineer" title that is actually software/production engineering is fine — judge the tasks, not the title.)
 - Roles requiring security clearance (Australian citizenship — he is not eligible)
 
+**In scope (do NOT reject):** general (non-ML) software, backend, full-stack, data, cloud/DevOps and test-automation engineering roles are now first-class targets — see Priority 5. An IT role needing a stack he must learn is fine. Migration-list recognition is the candidate's own concern, not a filter applied here.
+
 Flag but do not auto-reject:
+- **Year-of-study requirements** ("penultimate year", "a semester remaining after the placement", "graduating after <date>"). He graduates Dec 2026 and fails these literally. **Never exclude on this alone** (set 2026-08-01) — these criteria are applied loosely and waived for strong candidates. Score, draft, and flag the mismatch as a stated risk. Note this does *not* rescue a posting that also fails the citizenship/PR gate.
 - Roles requiring cloud (AWS/GCP/Azure) or MLOps as a hard requirement — a genuine gap, but often listed as nice-to-have. Score honestly; do not filter blind.
 - Roles requiring "Australian experience" — near-universal soft preference, rarely a real gate.
 
@@ -133,6 +181,7 @@ Only include jobs posted within the last 14 days, or with an application deadlin
 ## Adapting Queries
 
 If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- `/scrape internship` -> Priority 1 and 5 internship queries + custom part-time-viable searches
+- `/scrape internship` -> Priority 4b + Priority 1 and 5 topic queries carrying the placement/internship shape modifier
+- `/scrape parttime` -> Priority 4b part-time queries + Priority 1 and 5 topic queries carrying the part-time shape modifier
 - `/scrape graduate` -> Priority 4, ignoring the 14-day date filter
 - `/scrape vision` -> Priority 1, 2 and 3

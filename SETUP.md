@@ -116,6 +116,35 @@ cd ai-job-search
 
 Or manually: fork on GitHub, then clone your fork.
 
+### ⚠️ Your fork is public by default — decide this before you run anything
+
+A fork of a public repository is public. Once you start using this framework it accumulates files that describe **your** job search, not just the tooling:
+
+| File | What it exposes |
+|------|-----------------|
+| `.claude/skills/job-scraper/job_scraper/seen_jobs.json` | Every posting scraped, with fit scores and your reasons for skipping roles |
+| `documents/interview/` | Which employers you applied to, what you submitted, your weak points and prepared answers |
+| `.claude/skills/job-application-assistant/01-candidate-profile.md` | Your full profile, including honest notes on gaps |
+| Any tracker or shortlist file you create | Which roles you are pursuing right now |
+
+CVs and cover letters are already gitignored. The files above are the ones that catch people out — a current employer, a company you applied to, or an interviewer can read them.
+
+**Pick one before your first `/scrape` or `/apply`:**
+
+- **Make the fork private** (simplest, recommended). `gh repo edit --visibility private`. You lose nothing; upstream updates still work via the `upstream` remote.
+- **Or keep it public and ignore your personal state.** This repo's `.gitignore` already covers `seen_jobs.json` and `documents/interview/`. Add anything else you create that names employers.
+
+**If you have already committed personal state to a public fork,** ignoring it now is not enough — it stays in history. Purge it, then force-push:
+
+```bash
+git filter-branch --force --index-filter \
+  'git rm -r --cached --ignore-unmatch <path>' \
+  --prune-empty --tag-name-filter cat -- --all
+git push --force-with-lease origin <branch>
+```
+
+Back the files up first — `filter-branch` deletes them from your working tree as well as from history. Note also that force-pushing moves the branch pointer but does **not** guarantee GitHub deletes the orphaned commits; they can remain reachable by full SHA until garbage collection, which you may need to request from GitHub Support.
+
 ## 3. Install job search CLI dependencies
 Run these from the repository root.
 

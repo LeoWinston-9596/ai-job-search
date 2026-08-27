@@ -75,3 +75,19 @@ upskill/*.md
 
 # Brainstorm mockups (superpowers visual companion) - never ship
 .superpowers/
+
+# Personal job-search state - this repo is a PUBLIC fork, and these name the
+# specific roles and employers being pursued. Purged from history 2026-07-20.
+# Keep them local: they are working state, not framework code.
+.claude/skills/job-scraper/job_scraper/seen_jobs.json
+applications_ready.txt
+
+# Interview prep and personal experience records. Same reasoning: these name
+# employers, quote what was submitted to them, and set out the candidate's
+# weak points and how to answer for them. Purged from history 2026-07-20.
+documents/interview/
+
+# Waiting-period actions, per-employer follow-up plans and communication
+# scripts. Names employers and open constraints — same privacy class as above.
+documents/action-notes/
+.gstack/

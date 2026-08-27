@@ -1,5 +1,5 @@
 ---
-framework_version: 1.0.0
+framework_version: 1.2.0
 ---
 
 # CV Templates and Tailoring Guide
@@ -137,15 +137,54 @@ Reorder and emphasize based on the role. Use bold category labels.
 
 List **5-7 key competencies** in bullet format, tailored to the specific job. For each competency, briefly explain how it adds value to the position.
 
+**Include an AI Tooling / Agentic Workflows bullet on every CV** — this is a real, evidenced skill (see `01-candidate-profile.md`), not filler. Keep it to 1-2 lines:
+> **AI Tooling & Agentic Workflows:** builds and iterates with Claude Code, ChatGPT/Codex and Cursor; designed and runs a multi-agent automation pipeline for this job search (portal scraping, fit ranking, CV/cover-letter drafting with agent review); currently studying RAG/knowledge-base construction (Andrej Karpathy).
+
+Always name **Claude Code** specifically per the CLAUDE.md workflow rule. Never claim the RAG/Karpathy study as a completed or shipped project — it is ongoing self-directed learning. For roles where AI-tool fluency is directly relevant to the posting (software/dev roles, AI-adjacent roles), this bullet can move up in the ordering; for roles where it's peripheral, keep it but let it sit lower.
+
 ### Education
 - Always include your highest degrees
 - For senior roles, keep education brief (dates and titles only)
 - Include thesis topics when relevant to the target role
 
+#### In-progress qualifications must say so explicitly (mandatory)
+
+**A bare year range is not enough.** `2025–2026` on an entry read in mid-2026 looks like a *finished* degree, because a reader skimming a CV treats a closed range as closed. The profile statement saying "completing a Master of…" does not fix this — the education entry has to stand on its own, since that is where a reader checks the credential.
+
+State completion explicitly in the entry itself:
+
+```latex
+\item{\cventry{2025--2026}{Master of Computer Science, ...}{University}{Location}{}{\vspace{1pt}
+In progress, graduating December 2026. [topics]
+}}
+```
+
+Any of these work; pick one and use it consistently: `In progress, graduating <Month Year>.` / `Expected completion <Month Year>.` / a date field of `2025–present`.
+
+**Why this is not optional:** claiming a credential you do not yet hold is a factual misstatement, and it is the kind that gets discovered at reference or transcript check rather than at interview. It also costs nothing to fix. Apply the same rule to any in-progress certification or course.
+
+**Related:** if the candidate is a current student, make sure the profile statement, the education entry, and any work-rights or availability note all agree on the same completion date. Disagreement between them is worse than either version alone.
+
 ### Professional Experience
 - Rewrite bullet points to emphasize aspects most relevant to the target role
 - Use 4-6 bullets for most recent role, 3-4 for previous, 2-3 for older
 - **Emphasize measurable results** where possible: "Reduced processing time by X%", "Model adopted by the team"
+
+#### Check tenure against visible output
+
+Before finalising, look at each role the way a stranger will: **date span versus how much work is shown.** A two-year role represented by a single project reads as low output, whether or not that is fair. The reader does not know what filled the time, so they guess, and the guess is unflattering.
+
+This bites hardest on **career changers** (part of the tenure went into learning), on **long-cycle industrial or research work** (one deployment genuinely takes quarters), and on anyone whose employer kept them on one account or product.
+
+Three honest fixes, in order of preference:
+
+1. **Surface more real work.** Ask the candidate what else the period contained. Often there are real secondary projects, support work, or internal tooling that never made it onto the CV because it felt minor. This is the best fix when the material exists.
+2. **Make the phases explicit within the role.** If the span genuinely had stages, say so: an initial period learning the domain or supporting the team, then ownership of the named project through to delivery. A phased arc reads as a growth curve; an undifferentiated two-year block reads as stagnation.
+3. **Name the cycle length.** For industrial deployment, field work, clinical or regulatory projects, state what made it long: data collection from a live line, validation with domain experts, deployment and iteration against real output. Reviewers who know the domain will accept this immediately.
+
+**What not to do:** never pad with invented projects, and never quietly shorten the employment dates so the ratio looks better. Both are discoverable and both are worse than the perception problem you were solving.
+
+**Also prepare the interview answer.** If the CV still shows a long span against one project after these fixes, the question is coming. The candidate needs a ready two-part answer: what actually filled the time, and what the outcome was. Note it in the interview prep rather than leaving them to improvise.
 
 ### Handling Employment Gaps (Best Practice)
 If there is a gap in your employment history:

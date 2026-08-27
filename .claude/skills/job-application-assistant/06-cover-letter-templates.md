@@ -1,5 +1,5 @@
 ---
-framework_version: 1.0.0
+framework_version: 1.1.0
 ---
 
 # Cover Letter Templates and Tailoring Guide
@@ -145,6 +145,11 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 - 3-5 bullets is ideal
 - Start each bullet with bold label or action verb
 - Use `\textbf{Label:}` for category-style bullets
+
+### AI Tooling Bullet (include where it fits naturally)
+This is real, current practice (see `01-candidate-profile.md`), not a stretch — include one bullet or clause on it in most letters, especially for software/dev/AI-adjacent roles. Example phrasing (adapt, don't copy verbatim every time):
+> \textbf{Fluent with AI-augmented workflows:} I build and iterate using agentic coding tools including Claude Code, cross-developing with ChatGPT/Codex in Cursor. This job search itself runs on a multi-agent system I designed: portal scrapers, automated fit ranking, and a drafter-reviewer pipeline for tailored applications. I am currently studying to build a personal RAG knowledge base, following Andrej Karpathy's teaching.
+Always name **Claude Code** specifically. State the RAG/Karpathy work as ongoing self-study, never as a finished project. Trim to one sentence if space is tight rather than dropping it entirely — see the "genuine learning mentality" theme already used in some drafts, which pairs well with this.
 
 ### LaTeX Special Characters
 - Underscore: `\_`

@@ -29,6 +29,7 @@ FRAMEWORK_FILES = [
     "05-cv-templates.md",
     "06-cover-letter-templates.md",
     "07-interview-prep.md",
+    "08-application-forms.md",
     "SKILL.md",
 ]
 

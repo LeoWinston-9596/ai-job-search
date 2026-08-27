@@ -4,6 +4,10 @@ You are orchestrating a two-agent job application workflow. The job posting is p
 
 Follow these steps **exactly in order**. Do not skip steps.
 
+**Standing rule — write new facts back to the profile.** If the user confirms, corrects or supplies a fact that is not already in `01-candidate-profile.md` — a metric, a project detail, a skill, a scope correction — update that file in the same turn and bump its `framework_version`. Do not leave it living only in the conversation, in a draft, or in an interview-prep note.
+
+This is not bookkeeping. A fact that exists only in conversation **will be treated as unsupported by a later session and stripped from drafts as a fabrication.** That is exactly what happened on 2026-07-20: a genuine ~30% inference-latency result was deleted from eight documents because the profile had never recorded it, even though it was written down in an interview-prep file. The profile is the single source of truth — anything absent from it does not exist as far as future drafting is concerned.
+
 **Token-efficiency rules for this workflow:**
 - Never re-Read a file whose contents are already in your context from an earlier step. If you read it in Step 1, it is still available in Step 2.
 - When dispatching the reviewer agent, pass draft content **inline in the agent prompt** rather than asking the agent to Read files you already have in memory.
@@ -280,6 +284,16 @@ List the files written:
 - `cover_letters/cover_<company>_<role>.tex`
 
 Tell the user: "Both files are ready for your review. Open them to check the final output before compiling."
+
+### Update the Application Log (`applications_ready.txt`)
+
+If `applications_ready.txt` exists at the repo root, update it as part of finishing this application — do not wait for a separate instruction. It is gitignored personal data, distinct from `job_search_tracker.csv`: the tracker is a structured, machine-parseable record `/rank` and `/outcome` read; this file is a narrative, human-readable running log a person re-reads across sessions to remember what is in flight and what still needs to be said before or during an interview. Keep both in sync, but do not force one file's format onto the other. If the file does not exist, do not create it — it is opt-in, established by the user, not part of the framework's required output.
+
+1. **Find or start today's batch section.** Read the file. If a `本批已投递 (<today's date>)` section already exists (an earlier `/apply` run today), append this application's line to it. Otherwise insert a new dated section at the very top, immediately below the header — newest batch first is the file's established convention.
+2. **Add one line per application**, matching the file's existing format:
+   `<Company> — <Role> - <score if known from a prior /rank pass, otherwise omit> - <URL>`, with `[截止 <date>]` appended when the posting states a deadline. Never invent a score or deadline that isn't already known from this session.
+3. **Update the header's `最后更新` date** and the cumulative `累计: 投递 N · 进行中 N · 已拒 N` line if the file has one, incrementing by this application.
+4. **Only add a `面试前必须确认的事项` entry for this company if something genuinely still needs proactive disclosure.** Check what the drafted cover letter actually says: if a constraint (visa timing, a seniority or degree gap, a location limit) is already written into the letter in full, the interviewer will read it on paper and no interview-prep note is needed. Add an entry only for what is NOT already on paper — e.g. a location choice the application form makes you pick but the letter didn't lock in, or a follow-up question worth preparing for. Do not duplicate what the letter already says.
 
 ### Next Steps
 - **Submitted?** `/outcome <company>` logs it in the tracker and starts the per-application record that `/setup` later uses to calibrate the fit framework.
