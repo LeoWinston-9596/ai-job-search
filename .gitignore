@@ -80,7 +80,13 @@ upskill/*.md
 # specific roles and employers being pursued. Purged from history 2026-07-20.
 # Keep them local: they are working state, not framework code.
 .claude/skills/job-scraper/job_scraper/seen_jobs.json
+.agents/skills/job-scraper/job_scraper/seen_jobs.json
 applications_ready.txt
+
+# Direct-approach outreach drafts and log - names real people and their contact
+# details (emails) as cold-outreach targets. Never belongs in a public repo.
+documents/outreach-drafts.md
+documents/outreach-log.md
 
 # Interview prep and personal experience records. Same reasoning: these name
 # employers, quote what was submitted to them, and set out the candidate's

@@ -23,7 +23,7 @@ For contacting industrial, energy and manufacturing companies that have **not ad
 >
 > I build software for industrial settings, and I am writing because [COMPANY] [ONE SPECIFIC, VERIFIED THING — e.g. "runs its own control systems at the Port Kembla site" / "has grown past the point where spreadsheets hold the process together"].
 >
-> Briefly what I do: I built and then ran the document-processing service that replaced manual data entry for 2,000+ institutions, in Python, and held it to 98%+ accuracy and recall for fourteen months in production. Before computing I spent three years as a mechanical engineer at a manufacturing company, and my most relevant project since is a defect-detection system that ran on a live gear production line.
+> Briefly what I do: I spent fourteen months on the team that built the document-processing service that replaced manual data entry for 2,000+ institutions, in Python, helping hold it to 98%+ accuracy and recall in production. Before computing I spent three years as a mechanical engineer at a manufacturing company, and my most relevant work since is a defect-detection system that ran on a live gear production line.
 >
 > That combination is why I am approaching industrial companies specifically rather than software firms. I am finishing a Master of Computer Science at UOW in December 2026. Until then I can work 48 hours a fortnight; from December I am unrestricted and need no sponsorship.
 >
@@ -38,7 +38,7 @@ Shorter. LinkedIn truncates and nobody reads a wall.
 
 > Hi [NAME] — I am a Master of Computer Science student at UOW finishing in December, with a mechanical engineering degree and three years in manufacturing before that.
 >
-> I build Python systems that go into production and stay there: my last one ran for 2,000+ institutions at 98%+ accuracy for fourteen months, and I have worked on vision models running on a live production line.
+> I build Python systems that go into production and stay there: the last system I worked on ran for 2,000+ institutions at 98%+ accuracy for the fourteen months I was on the team, and I have worked on vision models running on a live production line.
 >
 > [COMPANY]'s work on [SPECIFIC THING] is close to where I want to be. Are you taking on anyone junior, in any shape — part time now, full time from December? Happy to start with a conversation.
 
